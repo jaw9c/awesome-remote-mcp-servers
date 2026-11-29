@@ -174,6 +174,11 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | Zapier | Automation | `https://mcp.zapier.com/api/mcp/mcp` | API Key | [Zapier](https://zapier.com) |
 | Apify | Web Data Extraction Platform | `https://mcp.apify.com` | API Key | [Apify](https://apify.com) |
 | Dappier | RAG-as-a-Service | `https://mcp.dappier.com/mcp` | API Key | [Dappier](https://dappier.com/) |
+| DirectAPI B2B KYB & Risk | B2B Intelligence | `https://whthpnd--b2b-company-kyb-risk-api.apify.actor/mcp` | API Key | [DirectAPI Labs](https://github.com/whthpnd/directapi-mcp-servers) |
+| DirectAPI CVE, KEV & EPSS Security | Security | `https://whthpnd--cve-exploit-package-security-api.apify.actor/mcp` | API Key | [DirectAPI Labs](https://github.com/whthpnd/directapi-mcp-servers) |
+| DirectAPI EU Company Registries | Compliance & KYB | `https://whthpnd--eu-company-registries-impressum-api.apify.actor/mcp` | API Key | [DirectAPI Labs](https://github.com/whthpnd/directapi-mcp-servers) |
+| DirectAPI SEC XBRL & Insiders | Finance | `https://whthpnd--sec-financials-insider-trading-api.apify.actor/mcp` | API Key | [DirectAPI Labs](https://github.com/whthpnd/directapi-mcp-servers) |
+| DirectAPI Wayback & Domain History | Developer Tools | `https://whthpnd--wayback-machine-domain-history-api.apify.actor/mcp` | API Key | [DirectAPI Labs](https://github.com/whthpnd/directapi-mcp-servers) |
 | Mercado Libre | E-Commerce | `https://mcp.mercadolibre.com/mcp` | API Key | [Mercado Libre MCP Server](https://mcp.mercadolibre.com/) |
 | Mercado Pago | Payments | `https://mcp.mercadopago.com/mcp` | API Key | [Mercado Pago MCP Server](https://mcp.mercadopago.com/) |
 | SearchAPI | Search | `https://www.searchapi.io/mcp` | API Key | [SearchAPI](https://www.searchapi.io) |
