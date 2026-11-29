@@ -78,6 +78,9 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | Cloudflare Workers | Software Development | `https://bindings.mcp.cloudflare.com/sse` | OAuth2.1 | [Cloudflare](https://cloudflare.com) |
 | Cloudflare Observability | Observability | `https://observability.mcp.cloudflare.com/sse` | OAuth2.1 | [Cloudflare](https://cloudflare.com) |
 | Cloudinary | Asset Management | `https://asset-management.mcp.cloudinary.com/sse` | OAuth2.1 | [Cloudinary](https://cloudinary.com) |
+| Contivo 交易员 · 投资数据取数 | Market Intelligence | `https://contivo-trader.supersubject.ai/mcp` | Open | [SuperSubject](https://github.com/shaozhengkun123) |
+| Contivo 占卜师 · 蓍草易经与塔罗 | Other | `https://contivo-oracle.supersubject.ai/mcp` | Open | [SuperSubject](https://github.com/shaozhengkun123) |
+| Contivo 精算师 · 保险监管制度知识库 | Documentation | `https://contivo-actuary.supersubject.ai/mcp` | Open | [SuperSubject](https://github.com/shaozhengkun123) |
 | Cortex | Internal Developer Portal | `https://mcp.cortex.io/mcp` | API Key | [Cortex](https://cortex.io) |
 | Dialer | Outbound Phone Calls | `https://getdialer.app/sse` | OAuth2.1 | [Dialer](https://getdialer.app) |
 | EAN-Search.org | Product Data | `https://www.ean-search.org/mcp` | OAuth2.1 | [EAN-Search.org](https://www.ean-search.org) |
