@@ -189,6 +189,7 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | SubwayInfo NYC | Other | `https://subwayinfo.nyc/mcp` | Open | [SubwayInfo NYC](https://subwayinfo.nyc) |
 | Wolfram | Productivity | `https://agenttools.wolfram.com/mcp` | Open | [Wolfram Research](https://www.wolfram.com/) |
 | Sienna by Knobs.co | E-Commerce | `https://sienna.knobs.co/mcp` | Open | [Knobs.co](https://knobs.co/pages/agents) |
+| Studio 001 Web Data Suite | Web Scraping | `https://mcp.apify.com/?tools=studio001/google-hotels-multi-ota-monitor,studio001/youtube-transcript-chapters-pro-api,studio001/b2b-email-finder-smtp-mx-verifier,studio001/google-ads-transparency-direct-rpc` | OAuth2.1 | [Studio 001](https://apify.com/studio001) |
 
 # Remote MCP Installation Guide
 
