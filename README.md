@@ -5883,6 +5883,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Klyf](https://klyf.ai) `https://klyf.ai/api/mcp`
   [![Klyf MCP connector](https://glama.ai/mcp/connectors/ai.klyf/klyf/badges/score.svg)](https://glama.ai/mcp/connectors/ai.klyf/klyf)
   🔐 - Read your YouTube analytics, audience and comments, and decide what to fix and what to make next.
+- [Kreatoai](https://kreatoai.com) `https://api.kreatoai.com/mcp`
+  [![Kreatoai MCP connector](https://glama.ai/mcp/connectors/com.kreatoai/kreatoai/badges/score.svg)](https://glama.ai/mcp/connectors/com.kreatoai/kreatoai)
+  🔐 - Schedule and publish posts on 9 networks, including Instagram, TikTok and YouTube, and reply to comments and DMs.
 - [KreatorMesh](https://kreatormesh.com/claude) `https://api.kreatormesh.com/api/mcp`
   [![KreatorMesh MCP connector](https://glama.ai/mcp/connectors/com.kreatormesh/kreatormesh/badges/score.svg)](https://glama.ai/mcp/connectors/com.kreatormesh/kreatormesh)
   🔐 - Schedule posts to 10 platforms and check drafts against hook rules learned from your own audience.
