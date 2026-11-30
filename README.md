@@ -189,6 +189,7 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | SubwayInfo NYC | Other | `https://subwayinfo.nyc/mcp` | Open | [SubwayInfo NYC](https://subwayinfo.nyc) |
 | Wolfram | Productivity | `https://agenttools.wolfram.com/mcp` | Open | [Wolfram Research](https://www.wolfram.com/) |
 | Sienna by Knobs.co | E-Commerce | `https://sienna.knobs.co/mcp` | Open | [Knobs.co](https://knobs.co/pages/agents) |
+| Creator & B2B Intelligence (Apify) | Data Analysis | `https://ajengayu89--substack-intelligence-scraper.apify.actor/mcp` | Bearer Token | [AjengAyu89](https://github.com/AjengAyu89/creator-b2b-mcp-scrapers) |
 
 # Remote MCP Installation Guide
 
