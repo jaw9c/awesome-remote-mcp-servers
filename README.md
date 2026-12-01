@@ -859,6 +859,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Call Me](https://callmemcp.com) `https://callmemcp.com/mcp`
   [![Call Me MCP connector](https://glama.ai/mcp/connectors/com.serdaroztetik/call-me/badges/score.svg)](https://glama.ai/mcp/connectors/com.serdaroztetik/call-me)
   🔓 - Your AI rings your iPhone, speaks its question, and gets your spoken answer back as text.
+- [call4me](https://call4.me) `https://call4.me/mcp`
+  [![call4me MCP connector](https://glama.ai/mcp/connectors/io.github.skeptrunedev/call4me/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.skeptrunedev/call4me)
+  🔐 - Your agent phones businesses for you to book, ask or cancel, waits on hold, and returns the outcome and transcript.
 - [CallForMe](https://callforme.tel) `https://callforme.tel/mcp`
   [![CallForMe MCP connector](https://glama.ai/mcp/connectors/tel.callforme/callforme/badges/score.svg)](https://glama.ai/mcp/connectors/tel.callforme/callforme)
   🔐 - Have your agent phone a business for quotes, bookings or cancellations and get the transcript and answers back.
