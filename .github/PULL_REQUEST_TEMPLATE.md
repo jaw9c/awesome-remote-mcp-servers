@@ -10,6 +10,7 @@ Auth: 🔓 none · 🔑 API key · 🔐 OAuth
 
 **Server:**
 **Endpoint:**
+**Backlink:** <!-- page on your website that links to your Glama listing -->
 
 - [ ] The endpoint is public and answers an MCP `initialize` request
 - [ ] Entry is in the correct category, in alphabetical order

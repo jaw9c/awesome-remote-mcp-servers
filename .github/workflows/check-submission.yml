@@ -170,6 +170,7 @@ jobs:
             const unreachable = [];
             const authMismatch = [];
             const badBadges = [];
+            const listings = [];
 
             for (const e of fresh) {
               const r = await probe(e.endpoint);
@@ -178,8 +179,9 @@ jobs:
               } else if (e.marks && !e.marks.includes(r.auth)) {
                 authMismatch.push(`\`${e.endpoint}\` – responded with ${r.auth}, entry says ${e.marks}`);
               }
-              if (e.badge && !(await connectorExists(e.badge))) {
-                badBadges.push(`\`${e.badge}\` – no such connector on Glama`);
+              if (e.badge) {
+                if (await connectorExists(e.badge)) listings.push(`https://glama.ai/mcp/connectors/${e.badge}`);
+                else badBadges.push(`\`${e.badge}\` – no such connector on Glama`);
               }
             }
 
@@ -268,4 +270,17 @@ jobs:
             ${duplicates.map(e => `- \`${e.endpoint}\``).join('\n')}
 
             Please remove the duplicate entries.`);
+            }
+
+            // Posted once on every PR that adds a server.
+            if (fresh.length) {
+              const target = listings.length
+                ? [...new Set(listings)].join(' and ')
+                : 'your listing on https://glama.ai/mcp/connectors';
+              await say('<!-- backlink-notice -->', `**We only merge PRs that show your website links back to your Glama listing.**
+
+            1. Link to ${target} from a page on your website.
+            2. Put that page's URL in this PR's description.
+
+            A GitHub README or the Glama page itself doesn't count.`);
             }

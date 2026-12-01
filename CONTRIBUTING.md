@@ -2,8 +2,8 @@
 
 Contributions are welcome and encouraged!
 
-> [!NOTE]
-> We prioritize PRs of MCP servers that include a backlink to your https://glama.ai/mcp/connectors MCP server listing. It can be a backlink from your website or badge included in the README.md. Make a note of the backlink in the PR description.
+> [!IMPORTANT]
+> We only merge PRs that show your website links back to your [Glama connector](https://glama.ai/mcp/connectors) listing. Put the URL of the page with the link in the PR description. A GitHub README or the Glama page itself doesn't count.
 
 ## What belongs here
 
