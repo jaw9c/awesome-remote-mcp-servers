@@ -5422,6 +5422,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Present of AI](https://presentofai.com/developers) `https://presentofai.com/mcp`
   [![Present of AI MCP connector](https://glama.ai/mcp/connectors/com.presentofai/present-of-ai/badges/score.svg)](https://glama.ai/mcp/connectors/com.presentofai/present-of-ai)
   🔓 - Sourced data on 4,900 AI companies, open AI jobs and dated AI news; every result links to its page.
+- [Propheus Digital Atlas](https://propheus.com/digital-atlas/mcp) `https://mcp.propheus.com/mcp`
+  [![Propheus Digital Atlas MCP connector](https://glama.ai/mcp/connectors/com.propheus/digital-atlas/badges/score.svg)](https://glama.ai/mcp/connectors/com.propheus/digital-atlas)
+  🔐 - US location intelligence across 10 spatial scales: 2026 demographics, catchments, rankings, and lookalikes.
 - [Proxmint](https://proxmint.com) `https://proxmint.com/api/mcp`
   [![Proxmint MCP connector](https://glama.ai/mcp/connectors/com.proxmint/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.proxmint/mcp)
   🔓 - Proxy prices, balance, usage, geo-targeted proxy lines and connection checks; account tools need an API key.
