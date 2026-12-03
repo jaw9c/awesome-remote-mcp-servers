@@ -189,7 +189,7 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | SubwayInfo NYC | Other | `https://subwayinfo.nyc/mcp` | Open | [SubwayInfo NYC](https://subwayinfo.nyc) |
 | Wolfram | Productivity | `https://agenttools.wolfram.com/mcp` | Open | [Wolfram Research](https://www.wolfram.com/) |
 | Sienna by Knobs.co | E-Commerce | `https://sienna.knobs.co/mcp` | Open | [Knobs.co](https://knobs.co/pages/agents) |
-| Shopify App Store Intelligence MCP | E-Commerce | `https://blueoceanstar--shopify-app-intel-mcp.apify.actor/mcp` | API Key | [BlueOceanStar](https://stockguard-qnwj.onrender.com/mcp-intel) |
+| Shopify App Store Intelligence MCP | E-Commerce | `https://blueoceanstar--shopify-app-intel-mcp.apify.actor/mcp` | API Key | [BlueOceanStar](https://stockguard.fly.dev/mcp-intel) |
 
 # Remote MCP Installation Guide
 
