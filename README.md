@@ -93,6 +93,7 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | Granola | Meeting Notes | `https://mcp.granola.ai/mcp` | OAuth2.1 | [Granola](https://granola.ai) |
 | Hive Intelligence | Crypto | `https://hiveintelligence.xyz/mcp` | OAuth 2.1 | [Hive Intelligence](https://hiveintelligence.xyz/) |
 | Instant | Software Development | `https://mcp.instantdb.com/mcp` | OAuth | [Instant](https://www.instantdb.com/) |
+| IntelliFin B2B Permits & Form D | Business Data | `https://mcp.apify.com/?actors=intellifin-data/us-building-permits-mcp,intellifin-data/texas-business-permits-mcp,intellifin-data/sec-form-d-kyb-mcp` | API Key | [IntelliFin](https://tools.intellifin.org/signal-pipeline) |
 | Intercom | Customer Support | `https://mcp.intercom.com/sse` | OAuth2.1 | [Intercom](https://intercom.com) |
 | Indeed | Job Board | `https://mcp.indeed.com/claude/mcp` | OAuth2.1 | [Indeed](https://indeed.com) |
 | Invidio | Video Platform | `https://mcp.invideo.io/sse` | OAuth2.1 | [Invidio](https://invideo.io/) |
