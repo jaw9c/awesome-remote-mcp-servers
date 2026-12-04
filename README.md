@@ -57,6 +57,7 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 - **Community**: Active user community and support channels
 
 ## Remote MCP Server List
+| EmailBench | Developer Tools | `https://emailbench.dev/api/mcp` | Open | [EmailBench](https://emailbench.dev) |
 
 | Name | Category | URL | Authentication | Maintainer |
 |------|----------|-------------|----------------|------------|
