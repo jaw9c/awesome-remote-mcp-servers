@@ -60,6 +60,9 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 
 | Name | Category | URL | Authentication | Maintainer |
 |------|----------|-------------|----------------|------------|
+| Ahem | Developer Tools | `https://api.useahem.com/mcp` | OAuth2.1 | [Ahem](https://useahem.com) |
+| Habit Pocket | Productivity | `https://api.habitpocket.io/mcp` | OAuth2.1 | [Habit Pocket](https://habitpocket.io) |
+| TaskPocket | Productivity | `https://api.taskpocket.io/api/public/v1/mcp` | OAuth2.1 | [TaskPocket](https://taskpocket.io) |
 | Airtable | Database | `https://mcp.airtable.com/mcp` | OAuth2.1 | [Airtable](https://airtable.com) |
 | Asana | Project Management | `https://mcp.asana.com/sse` | OAuth2.1 | [Asana](https://asana.com) |
 | Audioscrape | RAG-as-a-Service | `https://mcp.audioscrape.com` | OAuth2.1 | [Audioscrape](https://www.audioscrape.com) |
