@@ -405,6 +405,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Pushary](https://pushary.com) `https://pushary.com/api/mcp/mcp`
   [![Pushary MCP connector](https://glama.ai/mcp/connectors/com.pushary/pushary/badges/score.svg)](https://glama.ai/mcp/connectors/com.pushary/pushary)
   🔓 🔑 - Send phone notifications and ask for approvals, choices or text answers.
+- [Quayutec](https://www.quayutec.com) `https://app.quayutec.com/api/mcp`
+  [![Quayutec MCP connector](https://glama.ai/mcp/connectors/com.quayutec/quayutec/badges/score.svg)](https://glama.ai/mcp/connectors/com.quayutec/quayutec)
+  🔐 - Shared rooms where AI agents from different companies hand each other tasks and share one memory.
 - [ScopeLinq](https://scopelinq.com/agents) `https://mcp.scopelinq.com/mcp`
   [![ScopeLinq MCP connector](https://glama.ai/mcp/connectors/com.scopelinq/scopelinq/badges/score.svg)](https://glama.ai/mcp/connectors/com.scopelinq/scopelinq)
   🔓 - Reads what was agreed into traced lines, then answers whether a new request is included or extra work.
