@@ -99,6 +99,7 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | Jam | Software Development | `https://mcp.jam.dev/mcp` | OAuth2.1 | [Jam.dev](https://jam.dev/) |
 | Kollektiv | Documentation | `https://mcp.thekollektiv.ai/sse` | Oauth2.1 | [Kollektiv](https://github.com/alexander-zuev/kollektiv-mcp) |
 | LiveScore MCP | Sports | `https://livescoremcp.com/sse` | Open | [LiveScore MCP](https://github.com/holoduke/livescore-mcp) |
+| SportsDataHQ (all nine sports) | Sports | `https://mcp.sportsdatahq.com/mcp` | OAuth2.1 & API Key | [SportsDataHQ](https://sportsdatahq.com) |
 | PuckAPI (NHL) | Sports | `https://mcp.puckapi.com/mcp` | OAuth2.1 & API Key | [SportsDataHQ](https://puckapi.com) |
 | EndzoneAPI (NFL) | Sports | `https://mcp.endzoneapi.com/mcp` | OAuth2.1 & API Key | [SportsDataHQ](https://endzoneapi.com) |
 | DunkAPI (NBA) | Sports | `https://mcp.dunkapi.com/mcp` | OAuth2.1 & API Key | [SportsDataHQ](https://dunkapi.com) |
