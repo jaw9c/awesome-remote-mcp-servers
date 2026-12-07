@@ -190,7 +190,7 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | Wolfram | Productivity | `https://agenttools.wolfram.com/mcp` | Open | [Wolfram Research](https://www.wolfram.com/) |
 | Sienna by Knobs.co | E-Commerce | `https://sienna.knobs.co/mcp` | Open | [Knobs.co](https://knobs.co/pages/agents) |
 | VAT Number API | Finance | `https://vatnumberapi.com/mcp` | Open / API Key | [VAT Number API](https://vatnumberapi.com) |
-| Site Access Check | Accessibility | `https://siteaccesscheck.com/mcp` | Open / API Key | [Site Access Check](https://siteaccesscheck.com) |
+| Site Access Check | Accessibility | `https://siteaccesscheck.com/mcp` | Open | [Site Access Check](https://siteaccesscheck.com) |
 
 # Remote MCP Installation Guide
 
