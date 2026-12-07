@@ -102,6 +102,9 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | Linear | Project Management | `https://mcp.linear.app/sse` | OAuth2.1 | [Linear](https://linear.app) |
 | Listenetic | Productivity | `https://mcp.listenetic.com/v1/mcp` | OAuth2.1 | [Listenetic](https://app.listenetic.com) |
 | Malware Patrol | Threat Intelligence | `https://mcp.malwarepatrol.net/v1` | API Key | [Malware Patrol](https://malwarepatrol.net) |
+| Matric Data Cars | Data Analysis | `https://cars.matricdata.com/mcp` | OAuth2.1 & API Key | [Matric Data](https://matricdata.com) |
+| Matric Data Cities | Data Analysis | `https://cities.matricdata.com/mcp` | OAuth2.1 & API Key | [Matric Data](https://matricdata.com) |
+| Matric Data Colleges | Data Analysis | `https://colleges.matricdata.com/mcp` | OAuth2.1 & API Key | [Matric Data](https://matricdata.com) |
 | Meta Ads by Pipeboard | Advertising | `https://mcp.pipeboard.co/meta-ads-mcp` | OAuth2.1 | [Pipeboard](https://pipeboard.co) |
 | Metro MCP | Transit | `https://metro-mcp.anuragd.me/sse` | OAuth2.1 | [Anurag](https://metro-mcp.anuragd.me/) |
 | Miro | Design | `https://mcp.miro.com/` | OAuth2.1 | [Miro](https://miro.com) |
