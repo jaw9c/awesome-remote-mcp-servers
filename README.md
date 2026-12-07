@@ -189,6 +189,8 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | SubwayInfo NYC | Other | `https://subwayinfo.nyc/mcp` | Open | [SubwayInfo NYC](https://subwayinfo.nyc) |
 | Wolfram | Productivity | `https://agenttools.wolfram.com/mcp` | Open | [Wolfram Research](https://www.wolfram.com/) |
 | Sienna by Knobs.co | E-Commerce | `https://sienna.knobs.co/mcp` | Open | [Knobs.co](https://knobs.co/pages/agents) |
+| Cash-Mouth Outcome Clearinghouse | Finance | `https://bazaar.fastmesh.dev/x402/cards/cash_mouth_myerson_menu_escrow/mcp` | Open / x402 | [Cash-Mouth Clearinghouse](https://pjrpjr.github.io/cash-mouth-clearing/) |
+
 
 # Remote MCP Installation Guide
 
