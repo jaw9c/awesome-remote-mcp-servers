@@ -189,6 +189,10 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | SubwayInfo NYC | Other | `https://subwayinfo.nyc/mcp` | Open | [SubwayInfo NYC](https://subwayinfo.nyc) |
 | Wolfram | Productivity | `https://agenttools.wolfram.com/mcp` | Open | [Wolfram Research](https://www.wolfram.com/) |
 | Sienna by Knobs.co | E-Commerce | `https://sienna.knobs.co/mcp` | Open | [Knobs.co](https://knobs.co/pages/agents) |
+| Agent PDF Studio | Other | `https://agent-pdf-studio.onrender.com/mcp` | Open / API Key | [Agent Tools Studio](https://github.com/liujiayi7-vic/agent-tools-studio) |
+| Company Domain Intel | Data Analysis | `https://company-domain-intel.onrender.com/mcp` | Open / API Key | [Agent Tools Studio](https://github.com/liujiayi7-vic/agent-tools-studio) |
+| Web-to-Markdown AI Reader | Data Analysis | `https://company-domain-intel.onrender.com/mcp/web-reader` | Open / API Key | [Agent Tools Studio](https://github.com/liujiayi7-vic/agent-tools-studio) |
+| Website GEO & AI-Readiness Auditor | Data Analysis | `https://company-domain-intel.onrender.com/mcp/geo-audit` | Open / API Key | [Agent Tools Studio](https://github.com/liujiayi7-vic/agent-tools-studio) |
 
 # Remote MCP Installation Guide
 
