@@ -189,6 +189,8 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | SubwayInfo NYC | Other | `https://subwayinfo.nyc/mcp` | Open | [SubwayInfo NYC](https://subwayinfo.nyc) |
 | Wolfram | Productivity | `https://agenttools.wolfram.com/mcp` | Open | [Wolfram Research](https://www.wolfram.com/) |
 | Sienna by Knobs.co | E-Commerce | `https://sienna.knobs.co/mcp` | Open | [Knobs.co](https://knobs.co/pages/agents) |
+| EloEdge | Forecasting | `https://eloedge.com/api/mcp/mcp` | OAuth2.1 & API Key | [EloEdge](https://eloedge.com/docs/agent) |
+| EloEdge Data | Forecasting | `https://eloedge.com/api/mcp-data/mcp` | OAuth2.1 & API Key | [EloEdge](https://eloedge.com/data) |
 
 # Remote MCP Installation Guide
 
