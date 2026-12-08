@@ -191,7 +191,7 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | Sienna by Knobs.co | E-Commerce | `https://sienna.knobs.co/mcp` | Open | [Knobs.co](https://knobs.co/pages/agents) |
 | Pay With Prompt | Payments | `https://paywithprompt.tech/mcp` | Open | [Tinab](https://paywithprompt.tech) |
 | Tinab | Agent Productivity | `https://tinab.tech/mcp` | Open | [Tinab](https://tinab.tech) |
-| Cloudhil | Developer Tools | `https://cloudhil.tech/mcp` | OAuth2.1 & API Key | [Tinab](https://cloudhil.tech) |
+| Cloudhil | Developer Tools | `https://cloudhil.tech/mcp` | Open | [Tinab](https://cloudhil.tech) |
 
 # Remote MCP Installation Guide
 
