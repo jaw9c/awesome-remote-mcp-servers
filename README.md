@@ -336,6 +336,7 @@ Official support for MCP in API requests is supported by the following LLM provi
 - [Anthropic](https://docs.anthropic.com/en/docs/agents-and-tools/mcp-connector)
 - [OpenAI](https://platform.openai.com/docs/guides/tools-remote-mcp)
 - [Gemini](https://ai.google.dev/gemini-api/docs/function-calling?example=meeting#model_context_protocol_mcp)
+- [OLEG x402 Security & Audit MCP Server](https://x402.fored.id) - Remote Streamable HTTP MCP server ([/mcp](https://x402.fored.id/mcp)) & HTTP 402 (Base USDC) API with 220 security, Solidity/MEV, GDPR/AI Act, JSON/CSV PII sanitizer, TLS/DNS, and GitHub audit tools ([docs](https://fored.id/audit)).
 
 Note that it's easier to get started with API Token, based authentication for these servers. See the [FAQs](#faqs) section for more details.
 
