@@ -58,6 +58,7 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 
 ## Remote MCP Server List
 
+| IVFcost.co | Healthcare & Fertility Data | `https://ivfcost.co/api/mcp` | Open | [IVFcost.co](https://ivfcost.co/mcp-server) |
 | Name | Category | URL | Authentication | Maintainer |
 |------|----------|-------------|----------------|------------|
 | Airtable | Database | `https://mcp.airtable.com/mcp` | OAuth2.1 | [Airtable](https://airtable.com) |
