@@ -98,7 +98,7 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | Gridstitch | Hobbies | `https://stitch.rowhousesoftware.com/mcp` | Open | [Rowhouse Software](https://stitch.rowhousesoftware.com) |
 | Hive Intelligence | Crypto | `https://hiveintelligence.xyz/mcp` | OAuth 2.1 | [Hive Intelligence](https://hiveintelligence.xyz/) |
 | Hull & Hatch | Games | `https://decks.rowhousesoftware.com/mcp` | Open | [Rowhouse Software](https://decks.rowhousesoftware.com) |
-| Ink & Torch | Games | `https://maps.rowhousesoftware.com/mcp` | Open | [Rowhouse Software](https://maps.rowhousesoftware.com) |
+| Ink & Torch | Games | `https://maps.rowhousesoftware.com/mcp` | Open | [Rowhouse Software](https://inkandtorch.com) |
 | Instant | Software Development | `https://mcp.instantdb.com/mcp` | OAuth | [Instant](https://www.instantdb.com/) |
 | Intercom | Customer Support | `https://mcp.intercom.com/sse` | OAuth2.1 | [Intercom](https://intercom.com) |
 | Indeed | Job Board | `https://mcp.indeed.com/claude/mcp` | OAuth2.1 | [Indeed](https://indeed.com) |
