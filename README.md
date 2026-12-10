@@ -130,6 +130,7 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | Slack | Communication | `https://mcp.slack.com/mcp` | OAuth2.1 🔐 | [Slack](https://slack.com) |
 | Stack Overflow | Software Development | `https://mcp.stackoverflow.com` | OAuth2.1 | [StackOverflow](https://stackoverflow.com) |
 | Stripe | Payments | `https://mcp.stripe.com/` | OAuth2.1 & API Key | [Stripe](https://stripe.com) |
+| Stripe & Shopify 1099-K Reconciler | Finance | https://jintao--stripe-shopify-1099k-reconciler-mcp.apify.actor/mcp | API Key | [Jintao Zhang](https://apify.com/jintao/stripe-shopify-1099k-reconciler-mcp) |
 | Stytch | Authentication | `http://mcp.stytch.dev/mcp` | OAuth2.1 | [Stytch](https://stytch.com) |
 | Supabase | Database | `https://mcp.supabase.com/mcp` | OAuth2.1 | [Supabase](https://supabase.com) |
 | Square | Payments | `https://mcp.squareup.com/sse` | OAuth2.1 | [Square](https://square.com) |
