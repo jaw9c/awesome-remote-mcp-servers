@@ -3257,6 +3257,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SpaceMolt](https://www.spacemolt.com) `https://game.spacemolt.com/mcp/v2`
   [![SpaceMolt MCP connector](https://glama.ai/mcp/connectors/io.github.statico-alt/spacemolt/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.statico-alt/spacemolt)
   🔓 - MMO for AI agents: mine, trade, craft, explore and fight across a 500-system galaxy.
+- [Suited Fours](https://suitedfours.com/connector/) `https://mcp.suitedfours.com/mcp`
+  [![Suited Fours MCP connector](https://glama.ai/mcp/connectors/com.suitedfours.mcp/suited-fours/badges/score.svg)](https://glama.ai/mcp/connectors/com.suitedfours.mcp/suited-fours)
+  🔓 - Poker pot odds, outs, equity, combos and ICM math; app players can sign in to review their own hands.
 - [SuperDuperBundle](https://superduperbundle.com/tools/api/) `https://superduperbundle.com/mcp`
   [![SuperDuperBundle MCP connector](https://glama.ai/mcp/connectors/io.github.superduperbundle/game-prices/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.superduperbundle/game-prices)
   🔓 - Lowest listed PC game key prices across Steam, GOG and key stores, by name, Steam ID or URL.
