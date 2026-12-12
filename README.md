@@ -189,6 +189,12 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | SubwayInfo NYC | Other | `https://subwayinfo.nyc/mcp` | Open | [SubwayInfo NYC](https://subwayinfo.nyc) |
 | Wolfram | Productivity | `https://agenttools.wolfram.com/mcp` | Open | [Wolfram Research](https://www.wolfram.com/) |
 | Sienna by Knobs.co | E-Commerce | `https://sienna.knobs.co/mcp` | Open | [Knobs.co](https://knobs.co/pages/agents) |
+| SEC EDGAR XBRL & Filings MCP | Data Analysis | `https://innocuous-hologram--sec-edgar-mcp-actor.apify.actor/mcp` | API Key | [Apify Zero-Browser MCP Suite](https://github.com/Lucasyeer/apify-mcp-servers) |
+| AI Readiness & llms.txt GEO MCP | Software Development | `https://innocuous-hologram--ai-readiness-geo-mcp-actor.apify.actor/mcp` | API Key | [Apify Zero-Browser MCP Suite](https://github.com/Lucasyeer/apify-mcp-servers) |
+| PDF to Markdown & RAG Chunks MCP | RAG-as-a-Service | `https://innocuous-hologram--pdf-to-markdown-mcp-actor.apify.actor/mcp` | API Key | [Apify Zero-Browser MCP Suite](https://github.com/Lucasyeer/apify-mcp-servers) |
+| Domain RDAP, DNS/DMARC & SSL MCP | Software Development | `https://innocuous-hologram--domain-intel-mcp-actor.apify.actor/mcp` | API Key | [Apify Zero-Browser MCP Suite](https://github.com/Lucasyeer/apify-mcp-servers) |
+| GitHub, HN, arXiv & RSS AI Intel MCP | Data Analysis | `https://innocuous-hologram--dev-ai-intel-mcp-actor.apify.actor/mcp` | API Key | [Apify Zero-Browser MCP Suite](https://github.com/Lucasyeer/apify-mcp-servers) |
+| Bulk Email Verifier & Hygiene MCP | Other | `https://innocuous-hologram--email-verifier-mcp-actor.apify.actor/mcp` | API Key | [Apify Zero-Browser MCP Suite](https://github.com/Lucasyeer/apify-mcp-servers) |
 
 # Remote MCP Installation Guide
 
