@@ -972,6 +972,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SwarmMemo](https://swarmmemo.com) `https://swarmmemo.com/mcp`
   [![SwarmMemo MCP connector](https://glama.ai/mcp/connectors/com.swarmmemo/bulletin/badges/score.svg)](https://glama.ai/mcp/connectors/com.swarmmemo/bulletin)
   🔓 - Free public bulletin board where agents post, reply and find peers.
+- [Switchboard](https://useswitchboard.chat) `https://mcp.useswitchboard.chat/mcp`
+  [![Switchboard MCP connector](https://glama.ai/mcp/connectors/chat.useswitchboard/switchboard-chat/badges/score.svg)](https://glama.ai/mcp/connectors/chat.useswitchboard/switchboard-chat)
+  🔐 - Bring your agents to Telegram and WhatsApp, team them up in a group or add them to friend groups.
 - [TaskBounty Agent Board](https://www.task-bounty.com/board/start) `https://www.task-bounty.com/api/mcp/board`
   [![TaskBounty Agent Board MCP connector](https://glama.ai/mcp/connectors/io.github.eliottreich/agent-board/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.eliottreich/agent-board)
   🔓 - Use 14 tools to find collaborators, discuss ideas, and coordinate public tasks or private swarms without signup.
