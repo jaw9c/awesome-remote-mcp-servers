@@ -2663,6 +2663,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Layerz](https://layerz.cc/for-agents) `https://layerz.cc/mcp`
   [![Layerz MCP connector](https://glama.ai/mcp/connectors/cc.layerz.app/layerz/badges/score.svg)](https://glama.ai/mcp/connectors/cc.layerz.app/layerz)
   🔐 - Build, version and audit structured financial models from your agent, and export them to Excel.
+- [Ledgorithm](https://ledgorithm.com) `https://ledgorithm.com/api/mcp`
+  [![Ledgorithm MCP connector](https://glama.ai/mcp/connectors/com.ledgorithm/ledgorithm/badges/score.svg)](https://glama.ai/mcp/connectors/com.ledgorithm/ledgorithm)
+  🔐 - Double-entry accounting for small businesses and landlords: categorize bank lines, invoices, bills, and reports.
 - [legible-check](https://github.com/EzeAlfaro/legible-check-mcp) `https://legible-check.ezealfa.workers.dev/mcp`
   [![legible-check MCP connector](https://glama.ai/mcp/connectors/io.github.EzeAlfaro/legible-check/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.EzeAlfaro/legible-check)
   🔓 - DeFi verdicts, token risk, EVM data, web-to-Markdown and AI tools; free API key or x402 USDC.
