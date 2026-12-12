@@ -5528,6 +5528,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [SerpKite](https://serpkite.com/docs/mcp) `https://api.serpkite.com/v1/mcp`
   [![SerpKite MCP connector](https://glama.ai/mcp/connectors/io.github.SerpKite/serpkite/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.SerpKite/serpkite)
   🔐 - Google web, news, maps, scholar and shopping results, plus public webpages as Markdown, for AI agents. OAuth or API key.
+- [SerpWiz](https://serpwiz.com) `https://api.serpwiz.com/mcp`
+  [![SerpWiz MCP connector](https://glama.ai/mcp/connectors/com.serpwiz/search/badges/score.svg)](https://glama.ai/mcp/connectors/com.serpwiz/search)
+  🔐 - Live Google Search and Google Maps results, up to 200 places per Maps query; billed per successful call.
 - [Shapers](https://shapers.si) `https://mcp.shapers.si/mcp`
   [![Shapers MCP connector](https://glama.ai/mcp/connectors/si.shapers/shapers/badges/score.svg)](https://glama.ai/mcp/connectors/si.shapers/shapers)
   🔓 - Search engineers and researchers by public work (GitHub, Hugging Face, patents, papers, NASA, IETF); OAuth/key/x402.
