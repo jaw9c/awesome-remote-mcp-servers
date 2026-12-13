@@ -190,6 +190,12 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | Wolfram | Productivity | `https://agenttools.wolfram.com/mcp` | Open | [Wolfram Research](https://www.wolfram.com/) |
 | Sienna by Knobs.co | E-Commerce | `https://sienna.knobs.co/mcp` | Open | [Knobs.co](https://knobs.co/pages/agents) |
 | CNC Quote | Manufacturing & Engineering | `https://cnc-quote.evios.app/mcp` | Open / API Key | [Evios Apps](https://cnc-quote.evios.app) |
+| VibeSecurity | Security | `https://vibesecurity.evios.app/mcp` | Open / API Key | [Evios Apps](https://vibesecurity.evios.app) |
+| MCPGateway | Developer Tools | `https://mcpgateway.evios.app/mcp` | Open / API Key | [Evios Apps](https://mcpgateway.evios.app) |
+| AgentInbox | Software Development | `https://agentinbox.evios.app/mcp` | Open / API Key | [Evios Apps](https://agentinbox.evios.app) |
+| SignCheck | Legal | `https://signcheck.evios.app/mcp` | Open / API Key | [Evios Apps](https://signcheck.evios.app) |
+| CiteCheck | Scientific Research | `https://citecheck.evios.app/mcp` | Open / API Key | [Evios Apps](https://citecheck.evios.app) |
+| PDFtoJSON | Document Management | `https://pdftojson.evios.app/mcp` | Open / API Key | [Evios Apps](https://pdftojson.evios.app) |
 
 # Remote MCP Installation Guide
 
