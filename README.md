@@ -5706,6 +5706,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [DemiSignal](https://demisignal.com/tools/mcp-server?utm_source=awesome-mcp-servers&utm_medium=mcp-directory) `https://demisignal.com/mcp?utm_source=awesome-mcp-servers`
   [![DemiSignal MCP connector](https://glama.ai/mcp/connectors/com.demisignal/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.demisignal/mcp)
   🔓 - Grade a domain's live DMARC, SPF, DKIM, MX, BIMI and MTA-STS records, and generate SPF and DMARC records.
+- [Dexmond](https://dexmond.com/integrations.html) `https://api.dexmond.com/v1/mcp`
+  [![Dexmond MCP connector](https://glama.ai/mcp/connectors/com.dexmond/dexmond-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.dexmond/dexmond-mcp)
+  🔑 - EU-hosted DevSecOps & AI security tools: DLP, prompt guard, MCP audit, SQL/RLS, malware & PQ proof receipts.
 - [disclose.io Lookup](https://lookup.disclose.io/guide/mcp) `https://lookup.disclose.io/mcp`
   [![disclose.io Lookup MCP connector](https://glama.ai/mcp/connectors/io.github.disclose/lookup-disclose-io/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.disclose/lookup-disclose-io)
   🔓 - Find the security contact or vulnerability disclosure policy for a domain, package, repository or app.
