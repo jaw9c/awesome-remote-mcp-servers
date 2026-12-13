@@ -6827,6 +6827,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Natal Compass](https://natalcompass.com/connect) `https://natalcompass.com/mcp`
   [![Natal Compass MCP connector](https://glama.ai/mcp/connectors/com.natalcompass/connector/badges/score.svg)](https://glama.ai/mcp/connectors/com.natalcompass/connector)
   🔓 - Birth charts, transits, moon phase, retrogrades, synastry and solar returns.
+- [Opus Calculator](https://opuscalculator.com/agents/) `https://opuscalculator.com/mcp`
+  [![Opus Calculator MCP connector](https://glama.ai/mcp/connectors/com.opuscalculator/calculators/badges/score.svg)](https://glama.ai/mcp/connectors/com.opuscalculator/calculators)
+  🔓 - Runs free calculators (loans, percentages, BMI, unit conversions) with exact decimals and returns the page to cite.
 - [Penny Press](https://www.pennypress.org) `https://www.pennypress.org/mcp`
   [![Penny Press MCP connector](https://glama.ai/mcp/connectors/io.github.con-scribe/penny-press/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.con-scribe/penny-press)
   🔓 - Original essays on freedom, economics and philosophy; free for humans, pay-per-read for machines via x402 micropayments.
