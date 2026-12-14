@@ -157,6 +157,9 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | Exa Search | Search | `https://mcp.exa.ai/mcp` | Open | [Exa](https://exa.ai) |
 | Hugging Face | Software Development | `https://hf.co/mcp` | Open | [Hugging Face](https://huggingface.co) |
 | Semgrep | Software Development | `https://mcp.semgrep.ai/sse` | Open | [Semgrep](https://semgrep.dev/) |
+| DepthCarve | 3D / CNC / Laser | `https://depthcarve.com/api/mcp` | OAuth2.1 & API Key | [DepthCarve](https://depthcarve.com) |
+| FindWorkEmails | Sales / Email Verification | `https://findworkemails.com/api/mcp` | OAuth2.1 & API Key | [FindWorkEmails](https://findworkemails.com) |
+| SeedVR2 | Video Restoration / AI | `https://seedvr2.net/api/mcp` | OAuth2.1 | [SeedVR2](https://seedvr2.net) |
 | Remote MCP | MCP Directory | `https://mcp.remote-mcp.com` | Open | [Remote MCP](https://remote-mcp.com/) |
 | OpenMesh | Service Discovery | `https://api.openmesh.dev/mcp` | Open | [OpenMesh](https://openmesh.dev) |
 | OpenZeppelin Cairo Contracts | Software Development | `https://mcp.openzeppelin.com/contracts/cairo/mcp` | Open | [OpenZeppelin](https://openzeppelin.com) |
