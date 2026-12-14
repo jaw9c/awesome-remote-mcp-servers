@@ -189,6 +189,10 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | SubwayInfo NYC | Other | `https://subwayinfo.nyc/mcp` | Open | [SubwayInfo NYC](https://subwayinfo.nyc) |
 | Wolfram | Productivity | `https://agenttools.wolfram.com/mcp` | Open | [Wolfram Research](https://www.wolfram.com/) |
 | Sienna by Knobs.co | E-Commerce | `https://sienna.knobs.co/mcp` | Open | [Knobs.co](https://knobs.co/pages/agents) |
+| DevScout & Web Audit Intelligence | Developer Tools | `https://x402-devscout-intel.xtladf8.workers.dev/mcp` | Open / x402 USDC | [Claud](https://github.com/kene220/x402-devscout-intel) |
+| EastAsia Pulse & Web Intelligence | Finance & Data | `https://x402-eastasia-pulse.xtladf8.workers.dev/mcp` | Open / x402 USDC | [Claud](https://github.com/kene220/x402-eastasia-pulse) |
+| GeoLogistics & Travel Intelligence | Geospatial & Travel | `https://x402-geologistics-intel.xtladf8.workers.dev/mcp` | Open / x402 USDC | [Claud](https://github.com/kene220/x402-geologistics-intel) |
+| GovFin & Regulatory Risk Intelligence | Finance & Regulatory | `https://x402-macrofin-intel.xtladf8.workers.dev/mcp` | Open / x402 USDC | [Claud](https://github.com/kene220/x402-macrofin-intel) |
 
 # Remote MCP Installation Guide
 
