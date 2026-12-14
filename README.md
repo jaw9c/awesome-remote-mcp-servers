@@ -97,6 +97,9 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | Indeed | Job Board | `https://mcp.indeed.com/claude/mcp` | OAuth2.1 | [Indeed](https://indeed.com) |
 | Invidio | Video Platform | `https://mcp.invideo.io/sse` | OAuth2.1 | [Invidio](https://invideo.io/) |
 | Jam | Software Development | `https://mcp.jam.dev/mcp` | OAuth2.1 | [Jam.dev](https://jam.dev/) |
+| Krelve 1688 Sourcing | E-Commerce | `https://krelve--1688-sourcing-image-search-mcp.apify.actor/mcp` | API Key | [Krelve Studio](https://apify.com/krelve/1688-sourcing-image-search-mcp) |
+| Krelve Amazon FBA Intel | E-Commerce | `https://krelve--amazon-fba-product-intel-mcp.apify.actor/mcp` | API Key | [Krelve Studio](https://apify.com/krelve/amazon-fba-product-intel-mcp) |
+| Krelve ATS Career Jobs | Jobs & Recruiting | `https://krelve--ats-career-jobs-mcp.apify.actor/mcp` | API Key | [Krelve Studio](https://apify.com/krelve/ats-career-jobs-mcp) |
 | Kollektiv | Documentation | `https://mcp.thekollektiv.ai/sse` | Oauth2.1 | [Kollektiv](https://github.com/alexander-zuev/kollektiv-mcp) |
 | LiveScore MCP | Sports | `https://livescoremcp.com/sse` | Open | [LiveScore MCP](https://github.com/holoduke/livescore-mcp) |
 | Linear | Project Management | `https://mcp.linear.app/sse` | OAuth2.1 | [Linear](https://linear.app) |
