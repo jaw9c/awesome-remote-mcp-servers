@@ -189,6 +189,9 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | SubwayInfo NYC | Other | `https://subwayinfo.nyc/mcp` | Open | [SubwayInfo NYC](https://subwayinfo.nyc) |
 | Wolfram | Productivity | `https://agenttools.wolfram.com/mcp` | Open | [Wolfram Research](https://www.wolfram.com/) |
 | Sienna by Knobs.co | E-Commerce | `https://sienna.knobs.co/mcp` | Open | [Knobs.co](https://knobs.co/pages/agents) |
+| Hermit Quest | Gaming | `https://quest.hermitsh.ai/mcp` | OAuth2.1 | [hermitsh.ai](https://quest.hermitsh.ai/) |
+| Mese | Gaming | `https://mese.hermitsh.ai/mcp` | OAuth2.1 | [hermitsh.ai](https://mese.hermitsh.ai/) |
+| SHrimp | Productivity | `https://shrimp.hermitsh.ai/mcp` | OAuth2.1 | [hermitsh.ai](https://shrimp.hermitsh.ai/) |
 
 # Remote MCP Installation Guide
 
