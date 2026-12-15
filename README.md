@@ -194,7 +194,6 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 # Remote MCP Installation Guide
 
 > Kindy powered by [Install This MCP](https://github.com/janwilmake/install-this-mcp)
-> 
 
 
 ## MCP Clients
