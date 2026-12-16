@@ -61,6 +61,32 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | Name | Category | URL | Authentication | Maintainer |
 |------|----------|-------------|----------------|------------|
 | Airtable | Database | `https://mcp.airtable.com/mcp` | OAuth2.1 | [Airtable](https://airtable.com) |
+| API Keg Barcode Pass | E-Commerce | `https://barcode-pass.apikeg.com/mcp` | OAuth2.1 & API Key | [API Keg](https://apikeg.com) |
+| API Keg CalendarICS | Scheduling | `https://calendar-ics.apikeg.com/mcp` | OAuth2.1 & API Key | [API Keg](https://apikeg.com) |
+| API Keg Chart Viz | Data Analysis | `https://chart-viz.apikeg.com/mcp` | OAuth2.1 & API Key | [API Keg](https://apikeg.com) |
+| API Keg Civic Property | Real Estate | `https://civic-property.apikeg.com/mcp` | OAuth2.1 & API Key | [API Keg](https://apikeg.com) |
+| API Keg Context Crush | Productivity | `https://context-crush.apikeg.com/mcp` | OAuth2.1 & API Key | [API Keg](https://apikeg.com) |
+| API Keg Corp Registry | Market Intelligence | `https://corp-registry.apikeg.com/mcp` | OAuth2.1 & API Key | [API Keg](https://apikeg.com) |
+| API Keg CRM Cleanse | CRM | `https://crm-cleanse.apikeg.com/mcp` | OAuth2.1 & API Key | [API Keg](https://apikeg.com) |
+| API Keg Doc Redline | Document Management | `https://doc-redline.apikeg.com/mcp` | OAuth2.1 & API Key | [API Keg](https://apikeg.com) |
+| API Keg DOM Harvest | Web Scraping | `https://dom-harvest.apikeg.com/mcp` | OAuth2.1 & API Key | [API Keg](https://apikeg.com) |
+| API Keg Domain Deliverability | Security | `https://domain-deliverability.apikeg.com/mcp` | OAuth2.1 & API Key | [API Keg](https://apikeg.com) |
+| API Keg Geo Places | Location & Maps | `https://geo-places.apikeg.com/mcp` | OAuth2.1 & API Key | [API Keg](https://apikeg.com) |
+| API Keg HookSink | Software Development | `https://hook-sink.apikeg.com/mcp` | Open / OAuth2.1 & API Key | [API Keg](https://apikeg.com) |
+| API Keg Job Radar | Job Board | `https://job-radar.apikeg.com/mcp` | OAuth2.1 & API Key | [API Keg](https://apikeg.com) |
+| API Keg MailPreflight | Marketing | `https://mail-preflight.apikeg.com/mcp` | OAuth2.1 & API Key | [API Keg](https://apikeg.com) |
+| API Keg News Pulse | Search | `https://news-pulse.apikeg.com/mcp` | OAuth2.1 & API Key | [API Keg](https://apikeg.com) |
+| API Keg Office Template | Document Management | `https://office-template.apikeg.com/mcp` | OAuth2.1 & API Key | [API Keg](https://apikeg.com) |
+| API Keg Open Dev Social | Social Media | `https://open-dev.apikeg.com/mcp` | OAuth2.1 & API Key | [API Keg](https://apikeg.com) |
+| API Keg PDF Forge | Document Management | `https://pdf-forge.apikeg.com/mcp` | OAuth2.1 & API Key | [API Keg](https://apikeg.com) |
+| API Keg Product Intel | Product Data | `https://product-intel.apikeg.com/mcp` | OAuth2.1 & API Key | [API Keg](https://apikeg.com) |
+| API Keg Resume Parse | HR & Recruiting | `https://resume-parse.apikeg.com/mcp` | OAuth2.1 & API Key | [API Keg](https://apikeg.com) |
+| API Keg SEO Graph | Marketing | `https://seo-graph.apikeg.com/mcp` | OAuth2.1 & API Key | [API Keg](https://apikeg.com) |
+| API Keg Sheet SQL | Data Analysis | `https://sheet-sql.apikeg.com/mcp` | OAuth2.1 & API Key | [API Keg](https://apikeg.com) |
+| API Keg Site Intel | Market Intelligence | `https://site-intel.apikeg.com/mcp` | OAuth2.1 & API Key | [API Keg](https://apikeg.com) |
+| API Keg Spec Slice | Software Development | `https://spec-slice.apikeg.com/mcp` | OAuth2.1 & API Key | [API Keg](https://apikeg.com) |
+| API Keg Trace Diet | Observability | `https://trace-diet.apikeg.com/mcp` | OAuth2.1 & API Key | [API Keg](https://apikeg.com) |
+| API Keg WHOIS & RDAP | Security | `https://whois-rdap.apikeg.com/mcp` | OAuth2.1 & API Key | [API Keg](https://apikeg.com) |
 | Asana | Project Management | `https://mcp.asana.com/sse` | OAuth2.1 | [Asana](https://asana.com) |
 | Audioscrape | RAG-as-a-Service | `https://mcp.audioscrape.com` | OAuth2.1 | [Audioscrape](https://www.audioscrape.com) |
 | Atlassian | Software Development | `https://mcp.atlassian.com/v1/sse` | OAuth2.1 🔐 | [Atlassian](https://atlassian.com) |
