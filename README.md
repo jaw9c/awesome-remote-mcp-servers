@@ -87,6 +87,7 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | Firecrawl | Web Scraping | `https://mcp.firecrawl.dev/v2/mcp-oauth` | OAuth2.1 | [Firecrawl](https://www.firecrawl.dev/?utm_source=awesome-remote-mcp-servers&utm_medium=integration) |
 | Fireflies.ai | Meeting Notes | `https://api.fireflies.ai/mcp` | OAuth2.1 | [Fireflies.ai](https://fireflies.ai) |
 | Find-A-Domain | Productivity | `https://api.findadomain.dev/mcp` | Open | [Find-A-Domain](https://findadomain.dev) |
+| fynk | Document Management | `https://app.fynk.com/mcp` | OAuth2.1 | [fynk](https://fynk.com) |
 | Gamma | Design | `https://mcp.gamma.app/mcp` | OAuth2.1 | [Gamma](https://gamma.app) |
 | GitHub | Software Development | `https://api.githubcopilot.com/mcp` | OAuth2.1 🔐 | [GitHub](https://github.com) |
 | Globalping | Software Development | `https://mcp.globalping.dev/sse` | OAuth2.1 | [Globalping](https://globalping.io/) |
