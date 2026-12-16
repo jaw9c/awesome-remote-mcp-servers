@@ -5784,6 +5784,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [MCP Drift Observatory](https://github.com/mikerawsonnz/mcp-drift-observatory#readme) `https://drift.getvda.ai/mcp`
   [![MCP Drift Observatory MCP connector](https://glama.ai/mcp/connectors/ai.getvda/integration-agent/badges/score.svg)](https://glama.ai/mcp/connectors/ai.getvda/integration-agent)
   🔓 - Tells you if a public MCP server's declared tools changed since you approved it, from a daily crawl.
+- [MCPShield](https://mcpshield.dev/about) `https://mcpshield.dev/mcp`
+  [![MCPShield MCP connector](https://glama.ai/mcp/connectors/dev.mcpshield/mcpshield/badges/score.svg)](https://glama.ai/mcp/connectors/dev.mcpshield/mcpshield)
+  🔓 - Scan remote MCP servers for tool-poisoning and prompt injection, audit A2A/MCP security, and route live x402 agents.
 - [Mifori CertAgent](https://agent.mifori.com) `https://agent.mifori.com/mcp`
   [![Mifori CertAgent MCP connector](https://glama.ai/mcp/connectors/com.mifori.agent/mifori-cert-agent/badges/score.svg)](https://glama.ai/mcp/connectors/com.mifori.agent/mifori-cert-agent)
   🔓 - Live AI agent trust oracle: audit synthetic IQ, latency and JSON compliance via x402 or free telemetry tokens.
