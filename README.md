@@ -188,6 +188,14 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | SubwayInfo NYC | Other | `https://subwayinfo.nyc/mcp` | Open | [SubwayInfo NYC](https://subwayinfo.nyc) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=SubwayInfo%20NYC&connectorUrl=https%3A%2F%2Fsubwayinfo.nyc%2Fmcp) |
 | Wolfram | Productivity | `https://agenttools.wolfram.com/mcp` | Open | [Wolfram Research](https://www.wolfram.com/) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Wolfram&connectorUrl=https%3A%2F%2Fagenttools.wolfram.com%2Fmcp) |
 | Sienna by Knobs.co | E-Commerce | `https://sienna.knobs.co/mcp` | Open | [Knobs.co](https://knobs.co/pages/agents) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Sienna%20by%20Knobs.co&connectorUrl=https%3A%2F%2Fsienna.knobs.co%2Fmcp) |
+| Mamba Labs Company Signals | Data Analysis | `https://mcp.mambabuilt.com/c/company-signals/mcp` | OAuth2.1 | [Mamba Labs](https://mambabuilt.com) |
+| Mamba Labs Company Data | Data Analysis | `https://mcp.mambabuilt.com/c/company-data/mcp` | OAuth2.1 | [Mamba Labs](https://mambabuilt.com) |
+| Mamba Labs People and Outreach | CRM | `https://mcp.mambabuilt.com/c/people-and-outreach/mcp` | OAuth2.1 | [Mamba Labs](https://mambabuilt.com) |
+| Mamba Labs Lead Lists | CRM | `https://mcp.mambabuilt.com/c/lead-lists/mcp` | OAuth2.1 | [Mamba Labs](https://mambabuilt.com) |
+| Mamba Labs Jobs and Hiring | Data Analysis | `https://mcp.mambabuilt.com/c/jobs-and-hiring/mcp` | OAuth2.1 | [Mamba Labs](https://mambabuilt.com) |
+| Mamba Labs Social and Creators | Social Media | `https://mcp.mambabuilt.com/c/social-and-creators/mcp` | OAuth2.1 | [Mamba Labs](https://mambabuilt.com) |
+| Mamba Labs Web Data | Search | `https://mcp.mambabuilt.com/c/web-data/mcp` | OAuth2.1 | [Mamba Labs](https://mambabuilt.com) |
+| Mamba Labs Products and Markets | E-Commerce | `https://mcp.mambabuilt.com/c/products-and-markets/mcp` | OAuth2.1 | [Mamba Labs](https://mambabuilt.com) |
 
 # Remote MCP Installation Guide
 
