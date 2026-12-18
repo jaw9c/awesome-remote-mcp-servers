@@ -192,7 +192,7 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 # Remote MCP Installation Guide
 
 > Kindy powered by [Install This MCP](https://github.com/janwilmake/install-this-mcp)
-
+| iuiu | Game Development | `https://11i.xyz/mcp` | Open / API Key | [iuiu](https://11i.xyz) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=iuiu&connectorUrl=https%3A%2F%2F11i.xyz%2Fmcp) |
 
 ## MCP Clients
 
