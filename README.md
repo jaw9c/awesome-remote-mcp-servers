@@ -1,3 +1,4 @@
+| NursingJobs.Now | Healthcare / Jobs | `https://nursingjobs.now/api/mcp` | Open | [NursingJobs.Now](https://nursingjobs.now/data) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=NursingJobs.Now&connectorUrl=https%3A%2F%2Fnursingjobs.now%2Fapi%2Fmcp) |
 # Awesome Remote MCP Servers
 
 > 📧 **Subscribe to the Newsletter** Stay informed about new MCP servers and updates:
