@@ -6241,6 +6241,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [NexTool MCP for GLPI](https://nextoolsolutions.com/mcp) `https://mcp.nextoolsolutions.com/mcp`
   [![NexTool MCP for GLPI MCP connector](https://glama.ai/mcp/connectors/com.nextoolsolutions/glpi/badges/score.svg)](https://glama.ai/mcp/connectors/com.nextoolsolutions/glpi)
   🔐 - Search, create and update GLPI tickets, ITIL problems and changes, assets and knowledge base.
+- [Optanik](https://optanik.com/integrations/mcp) `https://app.optanik.com/mcp`
+  [![Optanik MCP connector](https://glama.ai/mcp/connectors/io.github.Optanik/optanik/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Optanik/optanik)
+  🔐 - RMM for IT teams and MSPs: devices, patches, BitLocker keys, help desk tickets and passwords on Windows, Linux, macOS.
 - [ORYKSA AI Employees](https://mcp.oryksa.com) `https://mcp.oryksa.com`
   [![ORYKSA AI Employees MCP connector](https://glama.ai/mcp/connectors/com.oryksa/ai-employees/badges/score.svg)](https://glama.ai/mcp/connectors/com.oryksa/ai-employees)
   🔐 - Add an AI support agent to the site you build: it learns every page and answers visitors by chat and voice.
