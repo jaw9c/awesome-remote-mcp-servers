@@ -31,7 +31,7 @@ Remote MCP servers are a more secure and easier way to use MCP - compared to oth
 
 There are two main ways to use remote MCP servers on this list.
 
-1. [Using a MCP ready client](#mcp-client) (Claude, ChatGPT, Cursor, etc.)
+1. [Using a MCP ready client](#mcp-client) (Claude, ChatGPT, Cursor, Grok, Muse, etc.)
 2. [In an API request to an LLM provider](#api-request) (OpenAI, Anthropic, Gemini, etc.)
 
 ## Authentication options
@@ -58,136 +58,137 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 
 ## Remote MCP Server List
 
-| Name | Category | URL | Authentication | Maintainer |
-|------|----------|-------------|----------------|------------|
-| Airtable | Database | `https://mcp.airtable.com/mcp` | OAuth2.1 | [Airtable](https://airtable.com) |
-| Asana | Project Management | `https://mcp.asana.com/sse` | OAuth2.1 | [Asana](https://asana.com) |
-| Audioscrape | RAG-as-a-Service | `https://mcp.audioscrape.com` | OAuth2.1 | [Audioscrape](https://www.audioscrape.com) |
-| Atlassian | Software Development | `https://mcp.atlassian.com/v1/sse` | OAuth2.1 🔐 | [Atlassian](https://atlassian.com) |
-| Attio | CRM | `https://mcp.attio.com/mcp` | OAuth2.1 | [Attio](https://attio.com) |
-| AWS Knowledge | Software Development | `https://knowledge-mcp.global.api.aws` | Open | [AWS](https://aws.github.io/) |
-| BGPT | Scientific Research | `https://bgpt.pro/mcp/sse` | Open / API Key | [BGPT](https://bgpt.pro/mcp) |
-| Box | Document Management | `https://mcp.box.com` | OAuth2.1 🔐| [Box](https://box.com) |
-| Buildkite | Software Development | `https://mcp.buildkite.com/mcp` | OAuth2.1 | [Buildkite](https://buildkite.com) |
-| Calendly | Scheduling | `https://mcp.calendly.com` | OAuth2.1 | [Calendly](https://calendly.com) |
-| Canva | Design | `https://mcp.canva.com/mcp` | OAuth2.1 | [Canva](https://canva.com) |
-| Carbon Voice | Productivity | `https://mcp.carbonvoice.app` | OAuth2.1 | [Carbon Voice](https://getcarbon.app) |
-| Circleback | Meeting Notes | `https://circleback.ai/api/mcp` | OAuth2.1 | [Circleback](https://circleback.ai) |
-| ClickUp | Project Management | `https://mcp.clickup.com/mcp` | OAuth2.1 🔐 | [ClickUp](https://clickup.com) |
-| Close CRM | CRM | `https://mcp.close.com/mcp` | OAuth2.1 🔐 & API Key | [Close](https://close.com/) |
-| Cloudflare Workers | Software Development | `https://bindings.mcp.cloudflare.com/sse` | OAuth2.1 | [Cloudflare](https://cloudflare.com) |
-| Cloudflare Observability | Observability | `https://observability.mcp.cloudflare.com/sse` | OAuth2.1 | [Cloudflare](https://cloudflare.com) |
-| Cloudinary | Asset Management | `https://asset-management.mcp.cloudinary.com/sse` | OAuth2.1 | [Cloudinary](https://cloudinary.com) |
-| Cortex | Internal Developer Portal | `https://mcp.cortex.io/mcp` | API Key | [Cortex](https://cortex.io) |
-| Dialer | Outbound Phone Calls | `https://getdialer.app/sse` | OAuth2.1 | [Dialer](https://getdialer.app) |
-| EAN-Search.org | Product Data | `https://www.ean-search.org/mcp` | OAuth2.1 | [EAN-Search.org](https://www.ean-search.org) |
-| Egnyte | Document Management | `https://mcp-server.egnyte.com/sse` | OAuth2.1 | [Egnyte](https://egnyte.com) |
-| Fathom | Meeting Notes | `https://api.fathom.ai/mcp` | OAuth2.1 | [Fathom](https://fathom.ai) |
-| Figma | Design | `https://mcp.figma.com/mcp` | OAuth2.1 🔐 | [Figma](https://figma.com) |
-| Fireflies.ai | Meeting Notes | `https://api.fireflies.ai/mcp` | OAuth2.1 | [Fireflies.ai](https://fireflies.ai) |
-| Find-A-Domain | Productivity | `https://api.findadomain.dev/mcp` | Open | [Find-A-Domain](https://findadomain.dev) |
-| Gamma | Design | `https://mcp.gamma.app/mcp` | OAuth2.1 | [Gamma](https://gamma.app) |
-| GitHub | Software Development | `https://api.githubcopilot.com/mcp` | OAuth2.1 🔐 | [GitHub](https://github.com) |
-| Globalping | Software Development | `https://mcp.globalping.dev/sse` | OAuth2.1 | [Globalping](https://globalping.io/) |
-| Grafbase | Software Development | `https://api.grafbase.com/mcp` | OAuth 2.1 | [Grafbase](https://grafbase.com) |
-| Granola | Meeting Notes | `https://mcp.granola.ai/mcp` | OAuth2.1 | [Granola](https://granola.ai) |
-| Hive Intelligence | Crypto | `https://hiveintelligence.xyz/mcp` | OAuth 2.1 | [Hive Intelligence](https://hiveintelligence.xyz/) |
-| Instant | Software Development | `https://mcp.instantdb.com/mcp` | OAuth | [Instant](https://www.instantdb.com/) |
-| Intercom | Customer Support | `https://mcp.intercom.com/sse` | OAuth2.1 | [Intercom](https://intercom.com) |
-| Indeed | Job Board | `https://mcp.indeed.com/claude/mcp` | OAuth2.1 | [Indeed](https://indeed.com) |
-| Invidio | Video Platform | `https://mcp.invideo.io/sse` | OAuth2.1 | [Invidio](https://invideo.io/) |
-| Jam | Software Development | `https://mcp.jam.dev/mcp` | OAuth2.1 | [Jam.dev](https://jam.dev/) |
-| Kollektiv | Documentation | `https://mcp.thekollektiv.ai/sse` | Oauth2.1 | [Kollektiv](https://github.com/alexander-zuev/kollektiv-mcp) |
-| LiveScore MCP | Sports | `https://livescoremcp.com/sse` | Open | [LiveScore MCP](https://github.com/holoduke/livescore-mcp) |
-| Linear | Project Management | `https://mcp.linear.app/sse` | OAuth2.1 | [Linear](https://linear.app) |
-| Listenetic | Productivity | `https://mcp.listenetic.com/v1/mcp` | OAuth2.1 | [Listenetic](https://app.listenetic.com) |
-| Malware Patrol | Threat Intelligence | `https://mcp.malwarepatrol.net/v1` | API Key | [Malware Patrol](https://malwarepatrol.net) |
-| Meta Ads by Pipeboard | Advertising | `https://mcp.pipeboard.co/meta-ads-mcp` | OAuth2.1 | [Pipeboard](https://pipeboard.co) |
-| Metro MCP | Transit | `https://metro-mcp.anuragd.me/sse` | OAuth2.1 | [Anurag](https://metro-mcp.anuragd.me/) |
-| Miro | Design | `https://mcp.miro.com/` | OAuth2.1 | [Miro](https://miro.com) |
-| MorningStar | Data Analysis | `https://mcp.morningstar.com/mcp` | OAuth2.1 | [MorningStar](https://morningstar.com) |
-| monday.com | Productivity | `https://mcp.monday.com/sse` | OAuth2.1 |  [monday MCP](https://github.com/mondaycom/mcp) |
-| mypromind.com | Learning | `https://www.mypromind.com/interface/mcp` | OAuth2.1 |  [mypromind MCP](https://www.mypromind.com) | 
-| Neon | Software Development | `https://mcp.neon.tech/mcp` | OAuth2.1 | [Neon](https://neon.tech) |
-| Netlify | Software Development | `https://netlify-mcp.netlify.app/mcp` | OAuth2.1 | [Netlify](https://netlify.com) |
-| Notion | Project Management | `https://mcp.notion.com/sse` | OAuth2.1 | [Notion](https://notion.so) |
-| Octagon | Market Intelligence | `https://mcp.octagonagents.com/mcp` | OAuth2.1 | [Octagon](https://octagonai.co) |
-| OneContext | RAG-as-a-Service | `https://rag-mcp-2.whatsmcp.workers.dev/sse` | OAuth2.1 | [OneContext](https://onecontext.ai) |
-| Otter.ai | Meeting Notes | `https://mcp.otter.ai/mcp` | OAuth2.1 | [Otter.ai](https://otter.ai) |
-| Outreach2day | Marketing | `https://public.outreach2day.com/mcp` | OAuth2.1 & API Key | [Outreach2day](https://outreach2day.com/mcp) |
-| PayPal | Payments | `https://mcp.paypal.com/sse` | OAuth2.1 | [PayPal](https://paypal.com) |
-| Parallel Task MCP | Web Research | `https://task-mcp.parallel.ai/mcp` | OAuth2.1 | [Parallel Web Systems](https://parallel.ai) |
-| Parallel Search MCP | Web Search | `https://search-mcp.parallel.ai/mcp` | OAuth2.1 | [Parallel Web Systems](https://parallel.ai) |
-| Peek.com | Other | `https://mcp.peek.com` | Open | [Peek.com](https://peek.com) |
-| Plaid | Payments | `https://api.dashboard.plaid.com/mcp/sse` | OAuth2.1 🔐| [Plaid](https://plaid.com) |
-| Prisma Postgres | Database |  `https://mcp.prisma.io/mcp` | OAuth2.1 | [Prisma Postgres](https://www.prisma.io/docs/postgres/integrations/mcp-server#remote-mcp-server)
-| Port IO | Internal Developer Portal | `https://mcp.port.io/v1` | OAuth2.1 | [Port IO](https://port.io) |
-| Ramp | Payments | `https://ramp-mcp-remote.ramp.com/mcp` | OAuth2.1 | [Ramp](https://ramp.com) |
-| Read AI | Meeting Notes | `https://api.read.ai/mcp` | OAuth2.1 | [Read AI](https://read.ai) |
-| Rube | Other | `https://rube.app/mcp` | Oauth2.1 | [Composio](https://composio.dev) |
-| Scorecard | AI Evaluation | `https://scorecard-mcp.dare-d5b.workers.dev/sse` | OAuth2.1 | [Scorecard](https://scorecard.io) |
-| Sentry | Software Development | `https://mcp.sentry.dev/sse` | OAuth2.1 | [Sentry](https://sentry.io) |
-| Slack | Communication | `https://mcp.slack.com/mcp` | OAuth2.1 🔐 | [Slack](https://slack.com) |
-| Stack Overflow | Software Development | `https://mcp.stackoverflow.com` | OAuth2.1 | [StackOverflow](https://stackoverflow.com) |
-| Stripe | Payments | `https://mcp.stripe.com/` | OAuth2.1 & API Key | [Stripe](https://stripe.com) |
-| Stytch | Authentication | `http://mcp.stytch.dev/mcp` | OAuth2.1 | [Stytch](https://stytch.com) |
-| Supabase | Database | `https://mcp.supabase.com/mcp` | OAuth2.1 | [Supabase](https://supabase.com) |
-| Square | Payments | `https://mcp.squareup.com/sse` | OAuth2.1 | [Square](https://square.com) |
-| ThoughtSpot | Data Analytics | `https://agent.thoughtspot.app/mcp` | OAuth2.1 | [ThoughtSpot](https://thoughtspot.com) |
-| tl;dv | Meeting Notes | `https://mcp.tldv.io/mcp` | OAuth2.1 | [tl;dv](https://tldv.io) |
-| Todoist | Productivity | `https://ai.todoist.net/mcp` | OAuth2.1 | [Doist](https://todoist.com) |
-| Turkish Airlines | Airlines | `https://mcp.turkishtechlab.com/mcp` | OAuth2.1 | [Turkish Technology](https://mcp.turkishtechlab.com/) |
-| TweetSave | Social Media | `https://mcp.tweetsave.org/sse` | Open | [TweetSave](https://tweetsave.org) |
-| xbird | Social Media | `https://xbirdapi.up.railway.app/mcp` | API Key | [xbird](https://github.com/checkra1neth/xbird-skill) |
-| Vercel | Software Development | `https://mcp.vercel.com/` | OAuth2.1 | [Vercel](https://vercel.com) |
-| VibeMarketing | Social Media | `https://vibemarketing.ninja/mcp` | OAuth2.1 | [VibeMarketing](https://vibemarketing.ninja) |
-| Webflow | CMS | `https://mcp.webflow.com/sse` | OAuth2.1 | [Webflow](https://webflow.com) |
-| Wix | CMS | `https://mcp.wix.com/sse` | OAuth2.1 | [Wix](https://wix.com) |
-| WebZum | Website Hosting | `https://webzum.com/api/mcp` | Open | [WebZum](https://webzum.com) |
-| Simplescraper | Web Scraping | `https://mcp.simplescraper.io/mcp` | OAuth2.1 | [Simplescraper](https://simplescraper.io) |
-| WayStation | Productivity | `https://waystation.ai/mcp` | OAuth2.1 | [WayStation](https://waystation.ai) |
-| Zenable | Security | `https://mcp.zenable.app/` | OAuth2.1 | [Zenable](https://zenable.io) |
-| Zine | Memory | `https://www.zine.ai/mcp` | OAuth2.1 | [Zine](https://www.zine.ai/) |
-| Zoom | Communication | `https://mcp.zoom.us/mcp/zoom/streamable` | OAuth2.1 | [Zoom](https://zoom.us) |
-| Cloudflare Docs | Documentation | `https://docs.mcp.cloudflare.com/sse` | Open | [Cloudflare](https://cloudflare.com) |
-| Astro Docs | Documentation | `https://mcp.docs.astro.build/mcp` | Open | [Astro](https://astro.build) |
-| Context Awesome | Specialised Dataset | `https://www.context-awesome.com/api/mcp` | Open | [Context Awesome](https://www.context-awesome.com/) |
-| Resemble AI | Documentation | `https://mcp.resemble.ai/sse` | Open | [Resemble AI](https://resemble.ai) |
-| DeepWiki | RAG-as-a-Service | `https://mcp.deepwiki.com/sse` | Open | [Devin](https://devin.ai/) |
-| Exa Search | Search | `https://mcp.exa.ai/mcp` | Open | [Exa](https://exa.ai) |
-| Hugging Face | Software Development | `https://hf.co/mcp` | Open | [Hugging Face](https://huggingface.co) |
-| Semgrep | Software Development | `https://mcp.semgrep.ai/sse` | Open | [Semgrep](https://semgrep.dev/) |
-| Remote MCP | MCP Directory | `https://mcp.remote-mcp.com` | Open | [Remote MCP](https://remote-mcp.com/) |
-| OpenMesh | Service Discovery | `https://api.openmesh.dev/mcp` | Open | [OpenMesh](https://openmesh.dev) |
-| OpenZeppelin Cairo Contracts | Software Development | `https://mcp.openzeppelin.com/contracts/cairo/mcp` | Open | [OpenZeppelin](https://openzeppelin.com) |
-| OpenZeppelin Solidity Contracts | Software Development | `https://mcp.openzeppelin.com/contracts/solidity/mcp` | Open | [OpenZeppelin](https://openzeppelin.com) |
-| OpenZeppelin Stellar Contracts | Software Development | `https://mcp.openzeppelin.com/contracts/stellar/mcp` | Open | [OpenZeppelin](https://openzeppelin.com) |
-| OpenZeppelin Stylus Contracts | Software Development | `https://mcp.openzeppelin.com/contracts/stylus/mcp` | Open | [OpenZeppelin](https://openzeppelin.com) |
-| LLM Text | Data Analysis | `https://mcp.llmtxt.dev/sse` | Open | [LLM Text](https://llmtxt.dev) |
-| GitMCP | Software Development | `https://gitmcp.io/docs` | Open | [GitMCP](https://gitmcp.io) |
-| Google Big Query | Data Analysis | `https://bigquery.googleapis.com/mcp` | API Key | [Google](https://docs.cloud.google.com/bigquery/docs/reference/mcp) |
-| Google Compute Engine	| Developer Tools | `https://compute.googleapis.com/mcp` | API Key | [Google](https://docs.cloud.google.com/compute/docs/reference/mcp) |
-| Google GKE | Developer Tools | `https://container.googleapis.com/mcp` | API Key | [Google](https://docs.cloud.google.com/kubernetes-engine/docs/reference/mcp) |
-| Google Maps | Mapping | `https://mapstools.googleapis.com/mcp` | API Key | [Google](https://developers.google.com/maps/ai/grounding-lite/reference/mcp) |
-| HubSpot | CRM | `https://app.hubspot.com/mcp/v1/http` | API Key | [HubSpot](https://hubspot.com) |
-| Needle | RAG-as-a-service | `https://mcp.needle-ai.com/mcp` | API Key | [Needle](https://needle-ai.com) |
-| Zapier | Automation | `https://mcp.zapier.com/api/mcp/mcp` | API Key | [Zapier](https://zapier.com) |
-| Apify | Web Data Extraction Platform | `https://mcp.apify.com` | API Key | [Apify](https://apify.com) |
-| Dappier | RAG-as-a-Service | `https://mcp.dappier.com/mcp` | API Key | [Dappier](https://dappier.com/) |
-| Mercado Libre | E-Commerce | `https://mcp.mercadolibre.com/mcp` | API Key | [Mercado Libre MCP Server](https://mcp.mercadolibre.com/) |
-| Mercado Pago | Payments | `https://mcp.mercadopago.com/mcp` | API Key | [Mercado Pago MCP Server](https://mcp.mercadopago.com/) |
-| SearchAPI | Search | `https://www.searchapi.io/mcp` | API Key | [SearchAPI](https://www.searchapi.io) |
-| Short.io | Link shortener | `https://ai-assistant.short.io/mcp` | API Key | [Short.io](https://short.io) |
-| zip1.io | Link shortener | `https://zip1.io/mcp` | Open | [zip1.io](https://zip1.io) |
-| Telnyx | Communication | `https://api.telnyx.com/v2/mcp` | API Key | [Telnyx](https://telnyx.com) |
-| Dodo Payments | Payments | `https://mcp.dodopayments.com/sse` | API Key | [Dodo Payments](https://dodopayments.com) |
-| Polar Signals | Software Development | `https://api.polarsignals.com/api/mcp/` | API Key | [Polar Signals](https://www.polarsignals.com/blog/posts/2025/07/17/the-mcp-for-performance-engineering) |
-| Manifold | Forecasting | `https://api.manifold.markets/v0/mcp` | Open | [Manifold](https://manifold.markets) |
-| Javadocs | Software Development | `https://www.javadocs.dev/mcp` | Open | [Javadocs.dev](https://javadocs.dev) |
-| CustomGPT.ai | RAG-as-a-service | `https://mcp.customgpt.ai` | API | [CustomGPT.ai](https://customgpt.ai) |
-| Ferryhopper | Other | `https://mcp.ferryhopper.com/mcp` | Open | [Ferryhopper](https://ferryhopper.github.io/fh-mcp/) |
-| SubwayInfo NYC | Other | `https://subwayinfo.nyc/mcp` | Open | [SubwayInfo NYC](https://subwayinfo.nyc) |
-| Wolfram | Productivity | `https://agenttools.wolfram.com/mcp` | Open | [Wolfram Research](https://www.wolfram.com/) |
+| Name | Category | URL | Authentication | Maintainer | Install |
+|------|----------|-------------|----------------|------------|---------|
+| Airtable | Database | `https://mcp.airtable.com/mcp` | OAuth2.1 | [Airtable](https://airtable.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Airtable&connectorUrl=https%3A%2F%2Fmcp.airtable.com%2Fmcp) |
+| Asana | Project Management | `https://mcp.asana.com/v2/mcp` | OAuth2.1 | [Asana](https://asana.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Asana&connectorUrl=https%3A%2F%2Fmcp.asana.com%2Fv2%2Fmcp) |
+| Audioscrape | RAG-as-a-Service | `https://mcp.audioscrape.com` | OAuth2.1 | [Audioscrape](https://www.audioscrape.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Audioscrape&connectorUrl=https%3A%2F%2Fmcp.audioscrape.com) |
+| Atlassian | Software Development | `https://mcp.atlassian.com/v1/mcp` | OAuth2.1 🔐 | [Atlassian](https://atlassian.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Atlassian&connectorUrl=https%3A%2F%2Fmcp.atlassian.com%2Fv1%2Fmcp) |
+| Attio | CRM | `https://mcp.attio.com/mcp` | OAuth2.1 | [Attio](https://attio.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Attio&connectorUrl=https%3A%2F%2Fmcp.attio.com%2Fmcp) |
+| AWS Knowledge | Software Development | `https://knowledge-mcp.global.api.aws` | Open | [AWS](https://aws.github.io/) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=AWS%20Knowledge&connectorUrl=https%3A%2F%2Fknowledge-mcp.global.api.aws) |
+| BGPT | Scientific Research | `https://bgpt.pro/mcp/mcp` | Open / API Key | [BGPT](https://bgpt.pro/mcp) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=BGPT&connectorUrl=https%3A%2F%2Fbgpt.pro%2Fmcp%2Fmcp) |
+| Box | Document Management | `https://mcp.box.com` | OAuth2.1 🔐| [Box](https://box.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Box&connectorUrl=https%3A%2F%2Fmcp.box.com) |
+| Buildkite | Software Development | `https://mcp.buildkite.com/mcp` | OAuth2.1 | [Buildkite](https://buildkite.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Buildkite&connectorUrl=https%3A%2F%2Fmcp.buildkite.com%2Fmcp) |
+| Calendly | Scheduling | `https://mcp.calendly.com` | OAuth2.1 | [Calendly](https://calendly.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Calendly&connectorUrl=https%3A%2F%2Fmcp.calendly.com) |
+| Canva | Design | `https://mcp.canva.com/mcp` | OAuth2.1 | [Canva](https://canva.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Canva&connectorUrl=https%3A%2F%2Fmcp.canva.com%2Fmcp) |
+| Carbon Voice | Productivity | `https://mcp.carbonvoice.app` | OAuth2.1 | [Carbon Voice](https://getcarbon.app) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Carbon%20Voice&connectorUrl=https%3A%2F%2Fmcp.carbonvoice.app) |
+| Circleback | Meeting Notes | `https://circleback.ai/api/mcp` | OAuth2.1 | [Circleback](https://circleback.ai) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Circleback&connectorUrl=https%3A%2F%2Fcircleback.ai%2Fapi%2Fmcp) |
+| ClickUp | Project Management | `https://mcp.clickup.com/mcp` | OAuth2.1 🔐 | [ClickUp](https://clickup.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=ClickUp&connectorUrl=https%3A%2F%2Fmcp.clickup.com%2Fmcp) |
+| Close CRM | CRM | `https://mcp.close.com/mcp` | OAuth2.1 🔐 & API Key | [Close](https://close.com/) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Close%20CRM&connectorUrl=https%3A%2F%2Fmcp.close.com%2Fmcp) |
+| Cloudflare Workers | Software Development | `https://bindings.mcp.cloudflare.com/mcp` | OAuth2.1 | [Cloudflare](https://cloudflare.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Cloudflare%20Workers&connectorUrl=https%3A%2F%2Fbindings.mcp.cloudflare.com%2Fmcp) |
+| Cloudflare Observability | Observability | `https://observability.mcp.cloudflare.com/mcp` | OAuth2.1 | [Cloudflare](https://cloudflare.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Cloudflare%20Observability&connectorUrl=https%3A%2F%2Fobservability.mcp.cloudflare.com%2Fmcp) |
+| Cloudinary | Asset Management | `https://asset-management.mcp.cloudinary.com/mcp` | OAuth2.1 | [Cloudinary](https://cloudinary.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Cloudinary&connectorUrl=https%3A%2F%2Fasset-management.mcp.cloudinary.com%2Fmcp) |
+| Cortex | Internal Developer Portal | `https://mcp.cortex.io/mcp` | API Key | [Cortex](https://cortex.io) |  |
+| Dialer | Outbound Phone Calls | `https://getdialer.app/mcp` | OAuth2.1 | [Dialer](https://getdialer.app) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Dialer&connectorUrl=https%3A%2F%2Fgetdialer.app%2Fmcp) |
+| EAN-Search.org | Product Data | `https://www.ean-search.org/mcp` | OAuth2.1 | [EAN-Search.org](https://www.ean-search.org) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=EAN-Search.org&connectorUrl=https%3A%2F%2Fwww.ean-search.org%2Fmcp) |
+| Egnyte | Document Management | `https://mcp-server.egnyte.com/mcp` | OAuth2.1 | [Egnyte](https://egnyte.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Egnyte&connectorUrl=https%3A%2F%2Fmcp-server.egnyte.com%2Fmcp) |
+| Fathom | Meeting Notes | `https://api.fathom.ai/mcp` | OAuth2.1 | [Fathom](https://fathom.ai) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Fathom&connectorUrl=https%3A%2F%2Fapi.fathom.ai%2Fmcp) |
+| Figma | Design | `https://mcp.figma.com/mcp` | OAuth2.1 🔐 | [Figma](https://figma.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Figma&connectorUrl=https%3A%2F%2Fmcp.figma.com%2Fmcp) |
+| Firecrawl | Web Scraping | `https://mcp.firecrawl.dev/v2/mcp-oauth` | OAuth2.1 | [Firecrawl](https://www.firecrawl.dev/?utm_source=awesome-remote-mcp-servers&utm_medium=integration) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Firecrawl&connectorUrl=https%3A%2F%2Fmcp.firecrawl.dev%2Fv2%2Fmcp-oauth) |
+| Fireflies.ai | Meeting Notes | `https://api.fireflies.ai/mcp` | OAuth2.1 | [Fireflies.ai](https://fireflies.ai) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Fireflies.ai&connectorUrl=https%3A%2F%2Fapi.fireflies.ai%2Fmcp) |
+| Find-A-Domain | Productivity | `https://api.findadomain.dev/mcp` | Open | [Find-A-Domain](https://findadomain.dev) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Find-A-Domain&connectorUrl=https%3A%2F%2Fapi.findadomain.dev%2Fmcp) |
+| Gamma | Design | `https://mcp.gamma.app/mcp` | OAuth2.1 | [Gamma](https://gamma.app) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Gamma&connectorUrl=https%3A%2F%2Fmcp.gamma.app%2Fmcp) |
+| GitHub | Software Development | `https://api.githubcopilot.com/mcp` | OAuth2.1 🔐 | [GitHub](https://github.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GitHub&connectorUrl=https%3A%2F%2Fapi.githubcopilot.com%2Fmcp) |
+| Globalping | Software Development | `https://mcp.globalping.dev/mcp` | OAuth2.1 | [Globalping](https://globalping.io/) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Globalping&connectorUrl=https%3A%2F%2Fmcp.globalping.dev%2Fmcp) |
+| Grafbase | Software Development | `https://api.grafbase.com/mcp` | OAuth 2.1 | [Grafbase](https://grafbase.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Grafbase&connectorUrl=https%3A%2F%2Fapi.grafbase.com%2Fmcp) |
+| Granola | Meeting Notes | `https://mcp.granola.ai/mcp` | OAuth2.1 | [Granola](https://granola.ai) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Granola&connectorUrl=https%3A%2F%2Fmcp.granola.ai%2Fmcp) |
+| Hive Intelligence | Crypto | `https://hiveintelligence.xyz/mcp` | OAuth 2.1 | [Hive Intelligence](https://hiveintelligence.xyz/) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Hive%20Intelligence&connectorUrl=https%3A%2F%2Fhiveintelligence.xyz%2Fmcp) |
+| Instant | Software Development | `https://mcp.instantdb.com/mcp` | OAuth | [Instant](https://www.instantdb.com/) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Instant&connectorUrl=https%3A%2F%2Fmcp.instantdb.com%2Fmcp) |
+| Intercom | Customer Support | `https://mcp.intercom.com/mcp` | OAuth2.1 | [Intercom](https://intercom.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Intercom&connectorUrl=https%3A%2F%2Fmcp.intercom.com%2Fmcp) |
+| Indeed | Job Board | `https://mcp.indeed.com/claude/mcp` | OAuth2.1 | [Indeed](https://indeed.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Indeed&connectorUrl=https%3A%2F%2Fmcp.indeed.com%2Fclaude%2Fmcp) |
+| Invidio | Video Platform | `https://mcp.invideo.io/mcp` | OAuth2.1 | [Invidio](https://invideo.io/) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Invidio&connectorUrl=https%3A%2F%2Fmcp.invideo.io%2Fmcp) |
+| Jam | Software Development | `https://mcp.jam.dev/mcp` | OAuth2.1 | [Jam.dev](https://jam.dev/) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Jam&connectorUrl=https%3A%2F%2Fmcp.jam.dev%2Fmcp) |
+| LiveScore MCP | Sports | `https://livescoremcp.com/mcp` | Open | [LiveScore MCP](https://github.com/holoduke/livescore-mcp) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=LiveScore%20MCP&connectorUrl=https%3A%2F%2Flivescoremcp.com%2Fmcp) |
+| Linear | Project Management | `https://mcp.linear.app/mcp` | OAuth2.1 | [Linear](https://linear.app) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Linear&connectorUrl=https%3A%2F%2Fmcp.linear.app%2Fmcp) |
+| Listenetic | Productivity | `https://mcp.listenetic.com/v1/mcp` | OAuth2.1 | [Listenetic](https://app.listenetic.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Listenetic&connectorUrl=https%3A%2F%2Fmcp.listenetic.com%2Fv1%2Fmcp) |
+| Malware Patrol | Threat Intelligence | `https://mcp.malwarepatrol.net/v1` | API Key | [Malware Patrol](https://malwarepatrol.net) |  |
+| Meta Ads by Pipeboard | Advertising | `https://mcp.pipeboard.co/meta-ads-mcp` | OAuth2.1 | [Pipeboard](https://pipeboard.co) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Meta%20Ads%20by%20Pipeboard&connectorUrl=https%3A%2F%2Fmcp.pipeboard.co%2Fmeta-ads-mcp) |
+| Metro MCP | Transit | `https://metro-mcp.anuragd.me/mcp` | OAuth2.1 | [Anurag](https://metro-mcp.anuragd.me/) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Metro%20MCP&connectorUrl=https%3A%2F%2Fmetro-mcp.anuragd.me%2Fmcp) |
+| Miro | Design | `https://mcp.miro.com/` | OAuth2.1 | [Miro](https://miro.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Miro&connectorUrl=https%3A%2F%2Fmcp.miro.com%2F) |
+| MorningStar | Data Analysis | `https://mcp.morningstar.com/mcp` | OAuth2.1 | [MorningStar](https://morningstar.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=MorningStar&connectorUrl=https%3A%2F%2Fmcp.morningstar.com%2Fmcp) |
+| monday.com | Productivity | `https://mcp.monday.com/mcp` | OAuth2.1 |  [monday MCP](https://github.com/mondaycom/mcp) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=monday.com&connectorUrl=https%3A%2F%2Fmcp.monday.com%2Fmcp) |
+| mypromind.com | Learning | `https://www.mypromind.com/interface/mcp` | OAuth2.1 |  [mypromind MCP](https://www.mypromind.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=mypromind.com&connectorUrl=https%3A%2F%2Fwww.mypromind.com%2Finterface%2Fmcp) |
+| Neon | Software Development | `https://mcp.neon.tech/mcp` | OAuth2.1 | [Neon](https://neon.tech) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Neon&connectorUrl=https%3A%2F%2Fmcp.neon.tech%2Fmcp) |
+| Netlify | Software Development | `https://netlify-mcp.netlify.app/mcp` | OAuth2.1 | [Netlify](https://netlify.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Netlify&connectorUrl=https%3A%2F%2Fnetlify-mcp.netlify.app%2Fmcp) |
+| Notion | Project Management | `https://mcp.notion.com/mcp` | OAuth2.1 | [Notion](https://notion.so) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Notion&connectorUrl=https%3A%2F%2Fmcp.notion.com%2Fmcp) |
+| Octagon | Market Intelligence | `https://mcp.octagonagents.com/mcp` | OAuth2.1 | [Octagon](https://octagonai.co) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Octagon&connectorUrl=https%3A%2F%2Fmcp.octagonagents.com%2Fmcp) |
+| OneContext | RAG-as-a-Service | `https://rag-mcp-2.whatsmcp.workers.dev/sse` | OAuth2.1 | [OneContext](https://onecontext.ai) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=OneContext&connectorUrl=https%3A%2F%2Frag-mcp-2.whatsmcp.workers.dev%2Fsse) |
+| Otter.ai | Meeting Notes | `https://mcp.otter.ai/mcp` | OAuth2.1 | [Otter.ai](https://otter.ai) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Otter.ai&connectorUrl=https%3A%2F%2Fmcp.otter.ai%2Fmcp) |
+| Outreach2day | Other | `https://public.outreach2day.com/mcp` | OAuth2.1 & API Key | [Outreach2day](https://outreach2day.com/mcp) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Outreach2day&connectorUrl=https%3A%2F%2Fpublic.outreach2day.com%2Fmcp) |
+| PayPal | Payments | `https://mcp.paypal.com/mcp` | OAuth2.1 | [PayPal](https://paypal.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=PayPal&connectorUrl=https%3A%2F%2Fmcp.paypal.com%2Fmcp) |
+| Parallel Task MCP | Web Research | `https://task-mcp.parallel.ai/mcp` | OAuth2.1 | [Parallel Web Systems](https://parallel.ai) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Parallel%20Task%20MCP&connectorUrl=https%3A%2F%2Ftask-mcp.parallel.ai%2Fmcp) |
+| Parallel Search MCP | Web Search | `https://search-mcp.parallel.ai/mcp` | OAuth2.1 | [Parallel Web Systems](https://parallel.ai) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Parallel%20Search%20MCP&connectorUrl=https%3A%2F%2Fsearch-mcp.parallel.ai%2Fmcp) |
+| Peek.com | Other | `https://mcp.peek.com` | Open | [Peek.com](https://peek.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Peek.com&connectorUrl=https%3A%2F%2Fmcp.peek.com) |
+| Plaid | Payments | `https://api.dashboard.plaid.com/mcp/` | OAuth2.1 🔐| [Plaid](https://plaid.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Plaid&connectorUrl=https%3A%2F%2Fapi.dashboard.plaid.com%2Fmcp%2F) |
+| Prisma Postgres | Database |  `https://mcp.prisma.io/mcp` | OAuth2.1 | [Prisma Postgres](https://www.prisma.io/docs/postgres/integrations/mcp-server#remote-mcp-server) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Prisma%20Postgres&connectorUrl=https%3A%2F%2Fmcp.prisma.io%2Fmcp) |
+| Port IO | Internal Developer Portal | `https://mcp.port.io/v1` | OAuth2.1 | [Port IO](https://port.io) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Port%20IO&connectorUrl=https%3A%2F%2Fmcp.port.io%2Fv1) |
+| Ramp | Payments | `https://ramp-mcp-remote.ramp.com/mcp` | OAuth2.1 | [Ramp](https://ramp.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Ramp&connectorUrl=https%3A%2F%2Framp-mcp-remote.ramp.com%2Fmcp) |
+| Read AI | Meeting Notes | `https://api.read.ai/mcp` | OAuth2.1 | [Read AI](https://read.ai) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Read%20AI&connectorUrl=https%3A%2F%2Fapi.read.ai%2Fmcp) |
+| Reeve | Agent Productivity | `https://api.reeve.fyi/mcp` | OAuth2.1 | [Reeve](https://www.reeve.fyi) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Reeve&connectorUrl=https%3A%2F%2Fapi.reeve.fyi%2Fmcp) |
+| Rube | Other | `https://rube.app/mcp` | Oauth2.1 | [Composio](https://composio.dev) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Rube&connectorUrl=https%3A%2F%2Frube.app%2Fmcp) |
+| Scorecard | AI Evaluation | `https://scorecard-mcp.dare-d5b.workers.dev/sse` | OAuth2.1 | [Scorecard](https://scorecard.io) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Scorecard&connectorUrl=https%3A%2F%2Fscorecard-mcp.dare-d5b.workers.dev%2Fsse) |
+| Sentry | Software Development | `https://mcp.sentry.dev/mcp` | OAuth2.1 | [Sentry](https://sentry.io) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Sentry&connectorUrl=https%3A%2F%2Fmcp.sentry.dev%2Fmcp) |
+| Slack | Communication | `https://mcp.slack.com/mcp` | OAuth2.1 🔐 | [Slack](https://slack.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Slack&connectorUrl=https%3A%2F%2Fmcp.slack.com%2Fmcp) |
+| Stack Overflow | Software Development | `https://mcp.stackoverflow.com` | OAuth2.1 | [StackOverflow](https://stackoverflow.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Stack%20Overflow&connectorUrl=https%3A%2F%2Fmcp.stackoverflow.com) |
+| Stripe | Payments | `https://mcp.stripe.com/` | OAuth2.1 & API Key | [Stripe](https://stripe.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Stripe&connectorUrl=https%3A%2F%2Fmcp.stripe.com%2F) |
+| Stytch | Authentication | `http://mcp.stytch.dev/mcp` | OAuth2.1 | [Stytch](https://stytch.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Stytch&connectorUrl=http%3A%2F%2Fmcp.stytch.dev%2Fmcp) |
+| Supabase | Database | `https://mcp.supabase.com/mcp` | OAuth2.1 | [Supabase](https://supabase.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Supabase&connectorUrl=https%3A%2F%2Fmcp.supabase.com%2Fmcp) |
+| Square | Payments | `https://mcp.squareup.com/mcp` | OAuth2.1 | [Square](https://square.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Square&connectorUrl=https%3A%2F%2Fmcp.squareup.com%2Fmcp) |
+| ThoughtSpot | Data Analytics | `https://agent.thoughtspot.app/mcp` | OAuth2.1 | [ThoughtSpot](https://thoughtspot.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=ThoughtSpot&connectorUrl=https%3A%2F%2Fagent.thoughtspot.app%2Fmcp) |
+| tl;dv | Meeting Notes | `https://mcp.tldv.io/mcp` | OAuth2.1 | [tl;dv](https://tldv.io) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=tl%3Bdv&connectorUrl=https%3A%2F%2Fmcp.tldv.io%2Fmcp) |
+| Todoist | Productivity | `https://ai.todoist.net/mcp` | OAuth2.1 | [Doist](https://todoist.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Todoist&connectorUrl=https%3A%2F%2Fai.todoist.net%2Fmcp) |
+| Turkish Airlines | Airlines | `https://mcp.turkishtechlab.com/mcp` | OAuth2.1 | [Turkish Technology](https://mcp.turkishtechlab.com/) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Turkish%20Airlines&connectorUrl=https%3A%2F%2Fmcp.turkishtechlab.com%2Fmcp) |
+| TweetSave | Social Media | `https://mcp.tweetsave.org/mcp` | Open | [TweetSave](https://tweetsave.org) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=TweetSave&connectorUrl=https%3A%2F%2Fmcp.tweetsave.org%2Fmcp) |
+| xbird | Social Media | `https://xbirdapi.up.railway.app/mcp` | API Key | [xbird](https://github.com/checkra1neth/xbird-skill) |  |
+| Vercel | Software Development | `https://mcp.vercel.com/` | OAuth2.1 | [Vercel](https://vercel.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Vercel&connectorUrl=https%3A%2F%2Fmcp.vercel.com%2F) |
+| VibeMarketing | Social Media | `https://vibemarketing.ninja/mcp` | OAuth2.1 | [VibeMarketing](https://vibemarketing.ninja) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=VibeMarketing&connectorUrl=https%3A%2F%2Fvibemarketing.ninja%2Fmcp) |
+| Webflow | CMS | `https://mcp.webflow.com/mcp` | OAuth2.1 | [Webflow](https://webflow.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Webflow&connectorUrl=https%3A%2F%2Fmcp.webflow.com%2Fmcp) |
+| Wix | CMS | `https://mcp.wix.com/mcp` | OAuth2.1 | [Wix](https://wix.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Wix&connectorUrl=https%3A%2F%2Fmcp.wix.com%2Fmcp) |
+| WebZum | Website Hosting | `https://webzum.com/api/mcp` | Open | [WebZum](https://webzum.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=WebZum&connectorUrl=https%3A%2F%2Fwebzum.com%2Fapi%2Fmcp) |
+| Simplescraper | Web Scraping | `https://mcp.simplescraper.io/mcp` | OAuth2.1 | [Simplescraper](https://simplescraper.io) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Simplescraper&connectorUrl=https%3A%2F%2Fmcp.simplescraper.io%2Fmcp) |
+| WayStation | Productivity | `https://waystation.ai/mcp` | OAuth2.1 | [WayStation](https://waystation.ai) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=WayStation&connectorUrl=https%3A%2F%2Fwaystation.ai%2Fmcp) |
+| Zenable | Security | `https://mcp.zenable.app/` | OAuth2.1 | [Zenable](https://zenable.io) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Zenable&connectorUrl=https%3A%2F%2Fmcp.zenable.app%2F) |
+| Zine | Memory | `https://www.zine.ai/mcp` | OAuth2.1 | [Zine](https://www.zine.ai/) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Zine&connectorUrl=https%3A%2F%2Fwww.zine.ai%2Fmcp) |
+| Zoom | Communication | `https://mcp.zoom.us/mcp/zoom/streamable` | OAuth2.1 | [Zoom](https://zoom.us) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Zoom&connectorUrl=https%3A%2F%2Fmcp.zoom.us%2Fmcp%2Fzoom%2Fstreamable) |
+| Cloudflare Docs | Documentation | `https://docs.mcp.cloudflare.com/mcp` | Open | [Cloudflare](https://cloudflare.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Cloudflare%20Docs&connectorUrl=https%3A%2F%2Fdocs.mcp.cloudflare.com%2Fmcp) |
+| Astro Docs | Documentation | `https://mcp.docs.astro.build/mcp` | Open | [Astro](https://astro.build) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Astro%20Docs&connectorUrl=https%3A%2F%2Fmcp.docs.astro.build%2Fmcp) |
+| Context Awesome | Specialised Dataset | `https://www.context-awesome.com/api/mcp` | Open | [Context Awesome](https://www.context-awesome.com/) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Context%20Awesome&connectorUrl=https%3A%2F%2Fwww.context-awesome.com%2Fapi%2Fmcp) |
+| Resemble AI | Documentation | `https://mcp.resemble.ai/mcp` | Open | [Resemble AI](https://resemble.ai) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Resemble%20AI&connectorUrl=https%3A%2F%2Fmcp.resemble.ai%2Fmcp) |
+| DeepWiki | RAG-as-a-Service | `https://mcp.deepwiki.com/mcp` | Open | [Devin](https://devin.ai/) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=DeepWiki&connectorUrl=https%3A%2F%2Fmcp.deepwiki.com%2Fmcp) |
+| Exa Search | Search | `https://mcp.exa.ai/mcp` | Open | [Exa](https://exa.ai) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Exa%20Search&connectorUrl=https%3A%2F%2Fmcp.exa.ai%2Fmcp) |
+| Hugging Face | Software Development | `https://hf.co/mcp` | Open | [Hugging Face](https://huggingface.co) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Hugging%20Face&connectorUrl=https%3A%2F%2Fhf.co%2Fmcp) |
+| Semgrep | Software Development | `https://mcp.semgrep.ai/mcp` | OAuth2.1 | [Semgrep](https://semgrep.dev/) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Semgrep&connectorUrl=https%3A%2F%2Fmcp.semgrep.ai%2Fmcp) |
+| Remote MCP | MCP Directory | `https://mcp.remote-mcp.com` | Open | [Remote MCP](https://remote-mcp.com/) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Remote%20MCP&connectorUrl=https%3A%2F%2Fmcp.remote-mcp.com) |
+| OpenMesh | Service Discovery | `https://api.openmesh.dev/mcp` | Open | [OpenMesh](https://openmesh.dev) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=OpenMesh&connectorUrl=https%3A%2F%2Fapi.openmesh.dev%2Fmcp) |
+| OpenZeppelin Cairo Contracts | Software Development | `https://mcp.openzeppelin.com/contracts/cairo/mcp` | Open | [OpenZeppelin](https://openzeppelin.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=OpenZeppelin%20Cairo%20Contracts&connectorUrl=https%3A%2F%2Fmcp.openzeppelin.com%2Fcontracts%2Fcairo%2Fmcp) |
+| OpenZeppelin Solidity Contracts | Software Development | `https://mcp.openzeppelin.com/contracts/solidity/mcp` | Open | [OpenZeppelin](https://openzeppelin.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=OpenZeppelin%20Solidity%20Contracts&connectorUrl=https%3A%2F%2Fmcp.openzeppelin.com%2Fcontracts%2Fsolidity%2Fmcp) |
+| OpenZeppelin Stellar Contracts | Software Development | `https://mcp.openzeppelin.com/contracts/stellar/mcp` | Open | [OpenZeppelin](https://openzeppelin.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=OpenZeppelin%20Stellar%20Contracts&connectorUrl=https%3A%2F%2Fmcp.openzeppelin.com%2Fcontracts%2Fstellar%2Fmcp) |
+| OpenZeppelin Stylus Contracts | Software Development | `https://mcp.openzeppelin.com/contracts/stylus/mcp` | Open | [OpenZeppelin](https://openzeppelin.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=OpenZeppelin%20Stylus%20Contracts&connectorUrl=https%3A%2F%2Fmcp.openzeppelin.com%2Fcontracts%2Fstylus%2Fmcp) |
+| GitMCP | Software Development | `https://gitmcp.io/docs` | Open | [GitMCP](https://gitmcp.io) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GitMCP&connectorUrl=https%3A%2F%2Fgitmcp.io%2Fdocs) |
+| Google Big Query | Data Analysis | `https://bigquery.googleapis.com/mcp` | API Key | [Google](https://docs.cloud.google.com/bigquery/docs/reference/mcp) |  |
+| Google Compute Engine	| Developer Tools | `https://compute.googleapis.com/mcp` | API Key | [Google](https://docs.cloud.google.com/compute/docs/reference/mcp) |  |
+| Google GKE | Developer Tools | `https://container.googleapis.com/mcp` | API Key | [Google](https://docs.cloud.google.com/kubernetes-engine/docs/reference/mcp) |  |
+| Google Maps | Mapping | `https://mapstools.googleapis.com/mcp` | API Key | [Google](https://developers.google.com/maps/ai/grounding-lite/reference/mcp) |  |
+| HubSpot | CRM | `https://app.hubspot.com/mcp/v1/http` | API Key | [HubSpot](https://hubspot.com) |  |
+| Needle | RAG-as-a-service | `https://mcp.needle-ai.com/mcp` | API Key | [Needle](https://needle-ai.com) |  |
+| Zapier | Automation | `https://mcp.zapier.com/api/mcp/mcp` | API Key | [Zapier](https://zapier.com) |  |
+| Apify | Web Data Extraction Platform | `https://mcp.apify.com` | API Key | [Apify](https://apify.com) |  |
+| Dappier | RAG-as-a-Service | `https://mcp.dappier.com/mcp` | API Key | [Dappier](https://dappier.com/) |  |
+| Mercado Libre | E-Commerce | `https://mcp.mercadolibre.com/mcp` | API Key | [Mercado Libre MCP Server](https://mcp.mercadolibre.com/) |  |
+| Mercado Pago | Payments | `https://mcp.mercadopago.com/mcp` | API Key | [Mercado Pago MCP Server](https://mcp.mercadopago.com/) |  |
+| SearchAPI | Search | `https://www.searchapi.io/mcp` | API Key | [SearchAPI](https://www.searchapi.io) |  |
+| Short.io | Link shortener | `https://ai-assistant.short.io/mcp` | API Key | [Short.io](https://short.io) |  |
+| zip1.io | Link shortener | `https://zip1.io/mcp` | Open | [zip1.io](https://zip1.io) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=zip1.io&connectorUrl=https%3A%2F%2Fzip1.io%2Fmcp) |
+| Telnyx | Communication | `https://api.telnyx.com/v2/mcp` | API Key | [Telnyx](https://telnyx.com) |  |
+| Dodo Payments | Payments | `https://mcp.dodopayments.com/mcp` | API Key | [Dodo Payments](https://dodopayments.com) |  |
+| Polar Signals | Software Development | `https://api.polarsignals.com/api/mcp/` | API Key | [Polar Signals](https://www.polarsignals.com/blog/posts/2025/07/17/the-mcp-for-performance-engineering) |  |
+| Manifold | Forecasting | `https://api.manifold.markets/v0/mcp` | Open | [Manifold](https://manifold.markets) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Manifold&connectorUrl=https%3A%2F%2Fapi.manifold.markets%2Fv0%2Fmcp) |
+| Javadocs | Software Development | `https://www.javadocs.dev/mcp` | Open | [Javadocs.dev](https://javadocs.dev) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Javadocs&connectorUrl=https%3A%2F%2Fwww.javadocs.dev%2Fmcp) |
+| CustomGPT.ai | RAG-as-a-service | `https://mcp.customgpt.ai` | API | [CustomGPT.ai](https://customgpt.ai) |  |
+| Ferryhopper | Other | `https://mcp.ferryhopper.com/mcp` | Open | [Ferryhopper](https://ferryhopper.github.io/fh-mcp/) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Ferryhopper&connectorUrl=https%3A%2F%2Fmcp.ferryhopper.com%2Fmcp) |
+| SubwayInfo NYC | Other | `https://subwayinfo.nyc/mcp` | Open | [SubwayInfo NYC](https://subwayinfo.nyc) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=SubwayInfo%20NYC&connectorUrl=https%3A%2F%2Fsubwayinfo.nyc%2Fmcp) |
+| Wolfram | Productivity | `https://agenttools.wolfram.com/mcp` | Open | [Wolfram Research](https://www.wolfram.com/) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Wolfram&connectorUrl=https%3A%2F%2Fagenttools.wolfram.com%2Fmcp) |
+| Sienna by Knobs.co | E-Commerce | `https://sienna.knobs.co/mcp` | Open | [Knobs.co](https://knobs.co/pages/agents) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Sienna%20by%20Knobs.co&connectorUrl=https%3A%2F%2Fsienna.knobs.co%2Fmcp) |
 
 # Remote MCP Installation Guide
 
@@ -199,7 +200,7 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 A complete list of MCP clients can be found [here](https://modelcontextprotocol.io/clients)
 
 **Server Name**: `My Awesome MCP Server`  
-**Server URL**: `https://mcp.my-awesome-server.com/sse`
+**Server URL**: `https://mcp.my-awesome-server.com/mcp`
 
 ## Cursor
 
@@ -210,7 +211,7 @@ A complete list of MCP clients can be found [here](https://modelcontextprotocol.
 {
   "mcpServers": {
     "test": {
-      "url": "https://mcp.my-awesome-server.com/sse"
+      "url": "https://mcp.my-awesome-server.com/mcp"
     }
   }
 }
@@ -229,7 +230,7 @@ A complete list of MCP clients can be found [here](https://modelcontextprotocol.
     "servers": {
       "test": {
         "type": "http",
-        "url": "https://mcp.my-awesome-server.com/sse"
+        "url": "https://mcp.my-awesome-server.com/mcp"
       }
     }
   }
@@ -240,9 +241,9 @@ A complete list of MCP clients can be found [here](https://modelcontextprotocol.
 
 ## Claude Desktop / Claude.ai
 
-**Instructions:** Go to Settings → Connectors → Add Custom Connector and fill in:
+**Instructions:** Click the **Add to Claude** badge in the [server table](#remote-mcp-server-list) to open the custom connector dialog with the name and URL pre-filled, or go to Settings → Connectors → Add Custom Connector and fill in:
 - **Name**: test
-- **URL**: https://mcp.my-awesome-server.com/sse
+- **URL**: https://mcp.my-awesome-server.com/mcp
 
 Please note that if you are part of an organisation, you may not have access to custom connectors at this point. Ask your org administator.
 
@@ -252,7 +253,7 @@ Please note that if you are part of an organisation, you may not have access to 
 
 **Command:**
 ```bash
-claude mcp add --transport http "test" https://mcp.my-awesome-server.com/sse
+claude mcp add --transport http "test" https://mcp.my-awesome-server.com/mcp
 ```
 
 **Instructions:** Run the command in your terminal
@@ -268,7 +269,7 @@ claude mcp add --transport http "test" https://mcp.my-awesome-server.com/sse
 {
   "mcpServers": {
     "test": {
-      "serverUrl": "https://mcp.my-awesome-server.com/sse"
+      "serverUrl": "https://mcp.my-awesome-server.com/mcp"
     }
   }
 }
@@ -285,7 +286,7 @@ claude mcp add --transport http "test" https://mcp.my-awesome-server.com/sse
 {
   "mcpServers": {
     "test": {
-      "url": "https://mcp.my-awesome-server.com/sse",
+      "url": "https://mcp.my-awesome-server.com/mcp",
       "type": "streamableHttp"
     }
   }
@@ -303,7 +304,7 @@ claude mcp add --transport http "test" https://mcp.my-awesome-server.com/sse
 {
   "mcpServers": {
     "test": {
-      "httpUrl": "https://mcp.my-awesome-server.com/sse"
+      "httpUrl": "https://mcp.my-awesome-server.com/mcp"
     }
   }
 }
@@ -320,13 +321,30 @@ Then, in connector settings click 'create'.
 Fill in:
 
 - **Name**: test
-- **URL**: https://mcp.my-awesome-server.com/sse
+- **URL**: https://mcp.my-awesome-server.com/mcp
 - **Authentication**: OAuth
 
 In a new chat ensure developer mode is turned on with the connector(s) selected.
 
 Please note that <a href="https://platform.openai.com/docs/guides/developer-mode" target="_blank">Developer Mode</a> must be enabled and this feature may not be available for everyone..
 
+---
+
+## Grok
+
+**Instructions:** In a new chat, send the prompt:
+```
+Connect to the MCP server https://mcp.my-awesome-server.com/mcp
+```
+
+---
+
+## Muse
+
+**Instructions:** In a new chat, send the prompt:
+```
+Connect to the MCP server https://mcp.my-awesome-server.com/mcp
+```
 
 ### API Libraries
 
@@ -349,8 +367,8 @@ This is not generally recommended for production use, as it is not a secure way 
 
 ### Why do some servers have a `/sse` and others a `/mcp`?
 
-The `/sse` endpoint is for the Server Sent Events (SSE) protocol. It is being slowly deprecated in favor of the `/mcp` endpoint.
-The `/mcp` endpoint is for the Streamed HTTP protocol.
+The `/sse` endpoint is for the legacy HTTP+SSE transport, which has been deprecated in the MCP specification in favor of the `/mcp` endpoint. Several providers (e.g. Asana, Cloudflare, DeepWiki, Linear, Sentry) have already shut down their `/sse` endpoints.
+The `/mcp` endpoint is for the Streamable HTTP transport, and is preferred wherever it is available.
 In the future some clients may only support adding servers by the prefix preceding the 'sse' or 'mcp' and self-discovering full URL.
 We will update this list as we see this happening.
 
@@ -365,6 +383,7 @@ We welcome contributions! Please follow these guidelines:
    - Category
    - URL
    - Authentication requirements (Only OAuth 2.0, following the MCP spec is supported)
+   - Install column (`[![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=<encoded-name>&connectorUrl=<encoded-url>)`, with both `connectorName` and `connectorUrl` percent-encoded; leave blank for API-key-only servers)
    - Example usage
 4. Submit a pull request
 
