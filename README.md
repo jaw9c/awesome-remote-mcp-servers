@@ -177,6 +177,7 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | Mercado Pago | Payments | `https://mcp.mercadopago.com/mcp` | API Key | [Mercado Pago MCP Server](https://mcp.mercadopago.com/) |  |
 | SearchAPI | Search | `https://www.searchapi.io/mcp` | API Key | [SearchAPI](https://www.searchapi.io) |  |
 | Short.io | Link shortener | `https://ai-assistant.short.io/mcp` | API Key | [Short.io](https://short.io) |  |
+| Shopify App-Gap Lead Qualifier | E-Commerce / Lead Enrichment | `https://pumpkin-energy-1hf--shopify-app-gap-lead-qualifier.apify.actor/mcp` | API Key | [StarDot Studio](https://github.com/krisx88/shopify-app-gap-lead-qualifier) |  |
 | zip1.io | Link shortener | `https://zip1.io/mcp` | Open | [zip1.io](https://zip1.io) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=zip1.io&connectorUrl=https%3A%2F%2Fzip1.io%2Fmcp) |
 | Telnyx | Communication | `https://api.telnyx.com/v2/mcp` | API Key | [Telnyx](https://telnyx.com) |  |
 | Dodo Payments | Payments | `https://mcp.dodopayments.com/mcp` | API Key | [Dodo Payments](https://dodopayments.com) |  |
