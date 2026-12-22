@@ -16,6 +16,7 @@ A curated, opinionated list of high-quality **remote** Model Context Protocol (M
 This is OpenAI and Anthropic's branding for connecting to remote MCP servers.
 
 ### What is the ChatGPT Apps SDK
+- [Image to Excel Online OCR](https://imagetoexcel.io/online-ocr) - Free browser-based Online OCR tool that extracts structured tables and text from images and scanned PDFs into Excel (`.xlsx`) and CSV.
 
 These are just Remote MCP servers too! They additionally provide UI components as resources that can use displayed inside ChatGPT.
 
