@@ -181,6 +181,7 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | Telnyx | Communication | `https://api.telnyx.com/v2/mcp` | API Key | [Telnyx](https://telnyx.com) |  |
 | Dodo Payments | Payments | `https://mcp.dodopayments.com/mcp` | API Key | [Dodo Payments](https://dodopayments.com) |  |
 | Polar Signals | Software Development | `https://api.polarsignals.com/api/mcp/` | API Key | [Polar Signals](https://www.polarsignals.com/blog/posts/2025/07/17/the-mcp-for-performance-engineering) |  |
+| OneHot | Software Development | `https://api.sqwish.ai/mcp` | API Key | [Sqwish Labs](https://docs.sqwish.ai/agent-skills) |  |
 | Manifold | Forecasting | `https://api.manifold.markets/v0/mcp` | Open | [Manifold](https://manifold.markets) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Manifold&connectorUrl=https%3A%2F%2Fapi.manifold.markets%2Fv0%2Fmcp) |
 | Javadocs | Software Development | `https://www.javadocs.dev/mcp` | Open | [Javadocs.dev](https://javadocs.dev) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Javadocs&connectorUrl=https%3A%2F%2Fwww.javadocs.dev%2Fmcp) |
 | CustomGPT.ai | RAG-as-a-service | `https://mcp.customgpt.ai` | API | [CustomGPT.ai](https://customgpt.ai) |  |
