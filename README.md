@@ -1579,6 +1579,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Search a human-reviewed directory of free tools and projects, including AI agent tooling, or suggest a new one.
 - [Postman](https://postman.com) `https://mcp.postman.com/mcp`
   🔐 - Work with Postman collections, environments, and APIs.
+- [Praxloop](https://praxloop.pro) `https://praxloop.pro/mcp`
+  [![Praxloop MCP connector](https://glama.ai/mcp/connectors/pro.praxloop/praxloop/badges/score.svg)](https://glama.ai/mcp/connectors/pro.praxloop/praxloop)
+  🔓 - Free remote MCP server guiding coding agents through structured planning, milestone builds, live runtime verification, visual reviews, bug fixes, and multi-CLI quota failover.
 - [Prompeteer](https://prompeteer.ai) `https://prompeteer.ai/mcp`
   [![Prompeteer MCP connector](https://glama.ai/mcp/connectors/ai.prompeteer/prompeteer/badges/score.svg)](https://glama.ai/mcp/connectors/ai.prompeteer/prompeteer)
   🔐 - Generates contextual prompts and agent skills for 140+ AI platforms, with a 16-dimension Prompt Score.
