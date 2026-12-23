@@ -220,21 +220,14 @@ A complete list of MCP clients can be found [here](https://modelcontextprotocol.
 
 ## VS Code
 
-**Instructions:** Add to VS Code settings.json
+With Copilot selected in VS Code:
 
-**Configuration:**
-```json
-{
-  "mcp": {
-    "servers": {
-      "test": {
-        "type": "http",
-        "url": "https://mcp.my-awesome-server.com/mcp"
-      }
-    }
-  }
-}
-```
+1. Run **Chat: Open Customizations** from the Command Palette, select **MCP Servers**, then choose **Add Server (+)** in the **User** group.
+2. Choose **HTTP (HTTP or Server-Sent Events)** and paste the publisher's remote endpoint. For a public example, use the Microsoft Learn server at `https://learn.microsoft.com/api/mcp`.
+3. Enter a unique server ID such as `microsoftLearn`.
+4. For a personal configuration, select **Global** and then **Copilot Global**. For a shared project, review the [available configuration destinations](https://code.visualstudio.com/docs/agent-customization/mcp-servers) first.
+
+See the [VS Code MCP setup guide](https://code.visualstudio.com/docs/agent-customization/mcp-servers) for client requirements and troubleshooting.
 
 ---
 
