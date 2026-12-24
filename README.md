@@ -396,6 +396,7 @@ We welcome contributions! Please follow these guidelines:
 Join the MCP community to stay updated and connect with other developers:
 
 - [Reddit Community](https://www.reddit.com/r/mcp/)
+- [MCPServers.sh](https://mcpservers.sh/) - Curated directory of the best MCP servers with category filters, transport types, and client setup guides
 
 ## License
 
