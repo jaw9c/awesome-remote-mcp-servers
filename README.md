@@ -13,6 +13,7 @@ A curated, opinionated list of high-quality **remote** Model Context Protocol (M
 
 ### What are Connectors?
 
+| RAQIM | AI Memory & Content | `https://raqim.pro/mcp` | OAuth2.1 | [RAQIM](https://raqim.pro) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=RAQIM&connectorUrl=https%3A%2F%2Fraqim.pro%2Fmcp) |
 This is OpenAI and Anthropic's branding for connecting to remote MCP servers.
 
 ### What is the ChatGPT Apps SDK
