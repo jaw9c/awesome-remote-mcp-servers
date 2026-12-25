@@ -381,6 +381,7 @@ We welcome contributions! Please follow these guidelines:
    - Server name
    - Category
    - URL
+   - | Kisvana Atelier | E-Commerce | `https://kisvana.com/api/mcp` | Open | [Kisvana](https://kisvana.com/llms.txt) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Kisvana%20Atelier&connectorUrl=https%3A%2F%2Fkisvana.com%2Fapi%2Fmcp) |
    - Authentication requirements (Only OAuth 2.0, following the MCP spec is supported)
    - Install column (`[![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=<encoded-name>&connectorUrl=<encoded-url>)`, with both `connectorName` and `connectorUrl` percent-encoded; leave blank for API-key-only servers)
    - Example usage
