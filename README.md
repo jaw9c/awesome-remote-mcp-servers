@@ -177,6 +177,11 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | Mercado Pago | Payments | `https://mcp.mercadopago.com/mcp` | API Key | [Mercado Pago MCP Server](https://mcp.mercadopago.com/) |  |
 | SearchAPI | Search | `https://www.searchapi.io/mcp` | API Key | [SearchAPI](https://www.searchapi.io) |  |
 | Short.io | Link shortener | `https://ai-assistant.short.io/mcp` | API Key | [Short.io](https://short.io) |  |
+| c0r.ai Food & Nutrition | Data Analysis | `https://api.c0r.ai/mcp/` | API Key | [ERARTA AI](https://food.c0r.ai) |  |
+| Hermes Real Estate Analytics | Data Analysis | `https://api.hermes.erarta.ai/mcp` | API Key | [ERARTA AI](https://hermes.erarta.ai) |  |
+| Summa Core Ledger & Tax Radar | Payments | `https://api.summa.erarta.ai/mcp/` | API Key | [ERARTA AI](https://summa.erarta.ai/docs/mcp) |  |
+| Maska Security Scanner | Software Development | `https://maska.erarta.ai/mcp` | API Key | [ERARTA AI](https://maska.erarta.ai/) |  |
+| ERARTA Zero-AI Photo Retouch | Other | `https://retouch.erarta.ai/mcp` | API Key | [ERARTA AI](https://retouch.erarta.ai/docs) |  |
 | zip1.io | Link shortener | `https://zip1.io/mcp` | Open | [zip1.io](https://zip1.io) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=zip1.io&connectorUrl=https%3A%2F%2Fzip1.io%2Fmcp) |
 | Telnyx | Communication | `https://api.telnyx.com/v2/mcp` | API Key | [Telnyx](https://telnyx.com) |  |
 | Dodo Payments | Payments | `https://mcp.dodopayments.com/mcp` | API Key | [Dodo Payments](https://dodopayments.com) |  |
