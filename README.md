@@ -400,3 +400,8 @@ Join the MCP community to stay updated and connect with other developers:
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+### Architecture, Lighting & Hospitality E-Commerce
+| Server | Category | URL | Auth | Install | Description |
+| --- | --- | --- | --- | --- | --- |
+| [Xiangpai Lighting B2B](https://www.xiangpailighting.com/) | Hospitality & OEM Lighting | `https://www.xiangpailighting.com/api/mcp` | None | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Xiangpai%20Lighting&connectorUrl=https%3A%2F%2Fwww.xiangpailighting.com%2Fapi%2Fmcp) | Zhongshan lighting factory catalog, Spanish alabaster & brass specs (110-240V, ETL/CE/SAA), sizing calculator & B2B RFQ |
+| [Nowmic Lighting](https://www.nowmic.com/) | Lighting & Interior Design | `https://www.nowmic.com/api/mcp` | None | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Nowmic%20Lighting&connectorUrl=https%3A%2F%2Fwww.nowmic.com%2Fapi%2Fmcp) | Spanish alabaster & brass lighting catalog, US 120V/EU 230V compliance & sloped-ceiling downrod calculator |
