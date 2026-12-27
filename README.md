@@ -15,7 +15,8 @@ A curated, opinionated list of high-quality **remote** Model Context Protocol (M
 
 This is OpenAI and Anthropic's branding for connecting to remote MCP servers.
 
-### What is the ChatGPT Apps SD
+### What is the ChatGPT Apps SDK
+
 These are just Remote MCP servers too! They additionally provide UI components as resources that can use displayed inside ChatGPT.
 
 ## Why Remote only?
@@ -186,9 +187,8 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 | Ferryhopper | Other | `https://mcp.ferryhopper.com/mcp` | Open | [Ferryhopper](https://ferryhopper.github.io/fh-mcp/) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Ferryhopper&connectorUrl=https%3A%2F%2Fmcp.ferryhopper.com%2Fmcp) |
 | SubwayInfo NYC | Other | `https://subwayinfo.nyc/mcp` | Open | [SubwayInfo NYC](https://subwayinfo.nyc) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=SubwayInfo%20NYC&connectorUrl=https%3A%2F%2Fsubwayinfo.nyc%2Fmcp) |
 | Wolfram | Productivity | `https://agenttools.wolfram.com/mcp` | Open | [Wolfram Research](https://www.wolfram.com/) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Wolfram&connectorUrl=https%3A%2F%2Fagenttools.wolfram.com%2Fmcp) |
-.co | E-Commerce | `https://sienna.knobs.co/mcp` | Open | [Knobs.co](https://knobs.co/pages/agents) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?
 | Sienna by Knobs.co | E-Commerce | `https://sienna.knobs.co/mcp` | Open | [Knobs.co](https://knobs.co/pages/agents) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Sienna%20by%20Knobs.co&connectorUrl=https%3A%2F%2Fsienna.knobs.co%2Fmcp) |
-| Membrane Intel | Finance | `https://membrane-control-plane.vercel.app/mcp/public` | Open | [Membrane Intel](https://membrane-control-plane.vercel.app) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Membrane%20Intel&connectorUrl=https%3A%2F%2Fmembrane-control-plane.vercel.app%2Fmcp%2Fpublic) |connector&connectorName=Membrane%20Intel&connectorUrl=https%3A%2F%2Fmembrane-control-plane.vercel.app%2Fmcp%2Fpublic) |logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Sienna%20by%20Knobs.co&connectorUrl=https%3A%2F%2Fsienna.knobs.co%2Fmcp) |
+| Membrane Intel | Finance | `https://membrane-control-plane.vercel.app/mcp/public` | Open | [Membrane Intel](https://membrane-control-plane.vercel.app) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Membrane%20Intel&connectorUrl=https%3A%2F%2Fmembrane-control-plane.vercel.app%2Fmcp%2Fpublic) |
 
 # Remote MCP Installation Guide
 
@@ -399,6 +399,5 @@ Join the MCP community to stay updated and connect with other developers:
 - [Reddit Community](https://www.reddit.com/r/mcp/)
 
 ## License
-| Membrane Intel | Finance | `https://membrane-control-plane.vercel.app/mcp/public` | Open | [Membrane Intel](https://membrane-control-plane.vercel.app) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Membrane%20Intel&connectorUrl=https%3A%2F%2Fmembrane-control-plane.vercel.app%2Fmcp%2Fpublic) |
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
