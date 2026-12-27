@@ -192,7 +192,7 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 # Remote MCP Installation Guide
 
 > Kindy powered by [Install This MCP](https://github.com/janwilmake/install-this-mcp)
-
+| GEO Citation X-Ray | Marketing & SEO | `https://maoxunxing.com/ai/api/mcp/` | Open | [XingMXTeam](https://github.com/XingMXTeam/geo-citation-xray-mcp) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GEO+Citation+X-Ray&connectorUrl=https%3A%2F%2Fmaoxunxing.com%2Fai%2Fapi%2Fmcp%2F) |
 
 ## MCP Clients
 
