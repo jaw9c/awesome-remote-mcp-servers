@@ -6453,6 +6453,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [OctoTrip](https://octotrip.app) `https://mcp.octotrip.app/rental-cars/mcp`
   [![OctoTrip MCP connector](https://glama.ai/mcp/connectors/app.octotrip/rental-cars/badges/score.svg)](https://glama.ai/mcp/connectors/app.octotrip/rental-cars)
   🔓 - Search and compare rental cars with real-time pricing across providers worldwide.
+- [OpenTravelWire](https://opentravelwire.com/developers) `https://opentravelwire.com/mcp`
+  [![OpenTravelWire MCP connector](https://glama.ai/mcp/connectors/com.opentravelwire/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.opentravelwire/mcp)
+  🔓 - Primary-source verified airline routes, resort openings/closures, cruise deployments, tourist taxes, and entry rules.
 - [Orizn Visa API](https://visa.orizn.app/integrations/mcp) `https://visa.orizn.app/mcp`
   [![Orizn Visa API MCP connector](https://glama.ai/mcp/connectors/io.github.MattJeff/orizn-visa-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.MattJeff/orizn-visa-mcp)
   🔓 - Visa rules for 49,750 passport-destination pairs, official sources; 2 tools keyless, X-API-Key for the rest.
