@@ -1,3 +1,4 @@
+| Agent Data Edge | Data & DeFi Intelligence | `https://x402-agent-data-edge.omerblau.workers.dev/mcp` | Open / x402 USDC | [Agent Data Edge](https://x402-agent-data-edge.omerblau.workers.dev/) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Agent%20Data%20Edge&connectorUrl=https%3A%2F%2Fx402-agent-data-edge.omerblau.workers.dev%2Fmcp) |
 # Awesome Remote MCP Servers
 
 > 📧 **Subscribe to the Newsletter** Stay informed about new MCP servers and updates:
