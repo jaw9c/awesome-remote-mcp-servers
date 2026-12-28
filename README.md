@@ -60,6 +60,11 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 
 | Name | Category | URL | Authentication | Maintainer | Install |
 |------|----------|-------------|----------------|------------|---------|
+| AgentGrid B2B Domain Intel | Data Analysis | `https://agentgrid--b2b-domain-intel-mcp.apify.actor/mcp` | API Key | [AgentGrid](https://apify.com/agentgrid) | |
+| AgentGrid EU DORA & Spain KYB | Data Analysis | `https://agentgrid--spain-eu-kyb-dora-mcp.apify.actor/mcp` | API Key | [AgentGrid](https://apify.com/agentgrid) | |
+| AgentGrid EU TED Procurement | Data Analysis | `https://agentgrid--eu-ted-procurement-mcp.apify.actor/mcp` | API Key | [AgentGrid](https://apify.com/agentgrid) | |
+| AgentGrid Product Recall Monitor | Data Analysis | `https://agentgrid--product-recall-barcode-mcp.apify.actor/mcp` | API Key | [AgentGrid](https://apify.com/agentgrid) | |
+| AgentGrid US Federal Register | Data Analysis | `https://agentgrid--us-federal-register-mcp.apify.actor/mcp` | API Key | [AgentGrid](https://apify.com/agentgrid) | |
 | Airtable | Database | `https://mcp.airtable.com/mcp` | OAuth2.1 | [Airtable](https://airtable.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Airtable&connectorUrl=https%3A%2F%2Fmcp.airtable.com%2Fmcp) |
 | Asana | Project Management | `https://mcp.asana.com/v2/mcp` | OAuth2.1 | [Asana](https://asana.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Asana&connectorUrl=https%3A%2F%2Fmcp.asana.com%2Fv2%2Fmcp) |
 | Audioscrape | RAG-as-a-Service | `https://mcp.audioscrape.com` | OAuth2.1 | [Audioscrape](https://www.audioscrape.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Audioscrape&connectorUrl=https%3A%2F%2Fmcp.audioscrape.com) |
