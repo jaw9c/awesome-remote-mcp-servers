@@ -379,6 +379,7 @@ We welcome contributions! Please follow these guidelines:
 Join the MCP community to stay updated and connect with other developers:
 
 - [Reddit Community](https://www.reddit.com/r/mcp/)
+- [IncoDesk](https://incodesk.com/) (`https://incodesk.com/api/mcp`) - Free remote MCP server for China 18-digit USCC verification, WCO HS6 lookup, ISO 2859-1 AQL inspection math, and DDP/CIF/FOB landed-cost calculations.
 
 ## License
 
