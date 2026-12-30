@@ -60,6 +60,7 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 
 | Name | Category | URL | Authentication | Maintainer | Install |
 |------|----------|-------------|----------------|------------|---------|
+| Agent Tools Showcase (Apify MCP) | Software Development | `https://mcp.apify.com/?tools=actors,wrought_evidence/vaultlens-hyperliquid-vault-screener,wrought_evidence/bountyscout-paid-oss-web3-bounties,wrought_evidence/purewhiteqa-ecommerce-white-bg-auditor,wrought_evidence/solpayguard-solana-pay-verifier` | OAuth2.1 | [haideng649-a11y](https://github.com/haideng649-a11y/agent-tools-showcase) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Agent%20Tools%20Showcase&connectorUrl=https%3A%2F%2Fmcp.apify.com%2F%3Ftools%3Dactors%2Cwrought_evidence%2Fvaultlens-hyperliquid-vault-screener%2Cwrought_evidence%2Fbountyscout-paid-oss-web3-bounties%2Cwrought_evidence%2Fpurewhiteqa-ecommerce-white-bg-auditor%2Cwrought_evidence%2Fsolpayguard-solana-pay-verifier) |
 | Airtable | Database | `https://mcp.airtable.com/mcp` | OAuth2.1 | [Airtable](https://airtable.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Airtable&connectorUrl=https%3A%2F%2Fmcp.airtable.com%2Fmcp) |
 | Asana | Project Management | `https://mcp.asana.com/v2/mcp` | OAuth2.1 | [Asana](https://asana.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Asana&connectorUrl=https%3A%2F%2Fmcp.asana.com%2Fv2%2Fmcp) |
 | Audioscrape | RAG-as-a-Service | `https://mcp.audioscrape.com` | OAuth2.1 | [Audioscrape](https://www.audioscrape.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Audioscrape&connectorUrl=https%3A%2F%2Fmcp.audioscrape.com) |
@@ -198,7 +199,7 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 
 A complete list of MCP clients can be found [here](https://modelcontextprotocol.io/clients)
 
-**Server Name**: `My Awesome MCP Server`  
+**Server Name**: `My Awesome MCP Server`
 **Server URL**: `https://mcp.my-awesome-server.com/mcp`
 
 ## Cursor
@@ -316,7 +317,7 @@ claude mcp add --transport http "test" https://mcp.my-awesome-server.com/mcp
 **Instructions:** First, go to 'Settings -> Connectors -> Advanced Settings' and turn on 'Developer Mode'.
 
 Then, in connector settings click 'create'.
-      
+
 Fill in:
 
 - **Name**: test
