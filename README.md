@@ -1331,6 +1331,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ComputeFirst](https://computefirst.net) `https://computefirst.net/mcp`
   [![ComputeFirst MCP connector](https://glama.ai/mcp/connectors/io.github.321zz321/computefirst/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.321zz321/computefirst)
   🔓 - Versioned deterministic tools for math, CSV and JSON, dates, text, hashing, identifiers and units; no key.
+- [ConnectorCrew](https://connectorcrew.com/connector) `https://connectorcrew.com/mcp`
+  [![ConnectorCrew MCP connector](https://glama.ai/mcp/connectors/com.connectorcrew/connectorcrew/badges/score.svg)](https://glama.ai/mcp/connectors/com.connectorcrew/connectorcrew)
+  🔓 - Checks an MCP connector against Claude, ChatGPT and Copilot directory rules, protocol, sign-in and security basics.
 - [ContextStream](https://contextstream.io) `https://mcp.contextstream.io/mcp`
   [![ContextStream MCP connector](https://glama.ai/mcp/connectors/io.contextstream/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.contextstream/mcp)
   🔐 - Shared project context for Cursor, Claude Code, Codex, and Grok. Intelligence isn’t the bottleneck. Context is.
