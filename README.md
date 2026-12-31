@@ -58,6 +58,8 @@ This is not an exhaustive list of all remote MCP servers. We maintain high stand
 
 ## Remote MCP Server List
 
+| LandFeed Deutschland | Real Estate & Land Data (Germany) | `https://api.landfeed.de/mcp` | OAuth2.1 | [LandFeed DE](https://landfeed.de/docs/mcp/) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=LandFeed%20Deutschland&connectorUrl=https%3A%2F%2Fapi.landfeed.de%2Fmcp) |
+| LandFeed Poland | Real Estate & Land Data (Poland) | `https://api.landfeed.pl/mcp` | OAuth2.1 | [LandFeed PL](https://docs.landfeed.pl/guides/pl/mcp-setup/) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=LandFeed%20Poland&connectorUrl=https%3A%2F%2Fapi.landfeed.pl%2Fmcp) |
 | Name | Category | URL | Authentication | Maintainer | Install |
 |------|----------|-------------|----------------|------------|---------|
 | Airtable | Database | `https://mcp.airtable.com/mcp` | OAuth2.1 | [Airtable](https://airtable.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Airtable&connectorUrl=https%3A%2F%2Fmcp.airtable.com%2Fmcp) |
