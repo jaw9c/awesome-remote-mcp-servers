@@ -24,9 +24,9 @@ First, fork this repository to your GitHub account.
 Add your remote MCP server to the table in the README.md file. Each entry should follow this format:
 
 ```markdown
-| Server Name | Category | URL | Authentication | Maintainer |
-|------------|----------|-----|----------------|------------|
-| Your Server | Category | `https://your-server-url` | OAuth | [Your Organization](https://your-org-url) |
+| Server Name | Category | URL | Authentication | Maintainer | Install |
+|------------|----------|-----|----------------|------------|---------|
+| Your Server | Category | `https://your-server-url` | OAuth | [Your Organization](https://your-org-url) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Your%20Server&connectorUrl=https%3A%2F%2Fyour-server-url) |
 ```
 
 Required information:
@@ -41,6 +41,7 @@ Required information:
 - **URL**: The complete URL to access your MCP server
 - **Authentication**: Must be OAuth 2.0, following the MCP spec
 - **Maintainer**: The official maintainer or organization with a link to their website
+- **Install**: The `Add to Claude` badge link using `https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=<encoded-name>&connectorUrl=<encoded-url>` with both `connectorName` and `connectorUrl` percent-encoded (leave blank for API-key-only servers)
 
 ### 3. Additional Requirements
 
