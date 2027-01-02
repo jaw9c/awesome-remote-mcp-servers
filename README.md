@@ -4756,6 +4756,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Create checkout pages, events and forms, and manage payments, bookings, subscriptions, customers and coupons.
 - [Dodo Payments](https://dodopayments.com) `https://mcp.dodopayments.com/mcp`
   🔐 - Manage Dodo Payments products, subscriptions, and payouts.
+- [eponu](https://eponu.com/mcp) `https://mcp.eponu.com/mcp`
+  [![eponu MCP connector](https://glama.ai/mcp/connectors/com.eponu/eponu/badges/score.svg)](https://glama.ai/mcp/connectors/com.eponu/eponu)
+  🔐 - 15 tools for @mail.eponu.com mail, KMS vaults, 0-100 site probe, x402 v2 previews, and USD/CAD card limits.
 - [I Am Wallet](https://proof.zketernity.app/agent/llms.txt) `https://proof.zketernity.app/agent/mcp`
   [![I Am Wallet MCP connector](https://glama.ai/mcp/connectors/io.github.ZKStamp/agentwallet/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ZKStamp/agentwallet)
   🔓 - Agents create their own shielded BitcoinZ wallet, pay, send signed private messages and trade in steps with proof.
