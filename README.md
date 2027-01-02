@@ -1276,6 +1276,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Apple RAG MCP](https://apple-rag.com) `https://mcp.apple-rag.com`
   [![Apple RAG MCP connector](https://glama.ai/mcp/connectors/com.apple-rag/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.apple-rag/mcp-server)
   🔓 - Search official Apple developer docs and WWDC transcripts with RAG and Jev ranking.
+- [AppOpportunity](https://appopportunity.com/connect) `https://appopportunity.com/mcp`
+  [![AppOpportunity MCP connector](https://glama.ai/mcp/connectors/com.appopportunity/app-ideas/badges/score.svg)](https://glama.ai/mcp/connectors/com.appopportunity/app-ideas)
+  🔓 - Check rivals for an app idea, find market gaps in the App Store and get build plans made from bad reviews.
 - [Astro Docs](https://astro.build) `https://mcp.docs.astro.build/mcp`
   🔓 - Search the Astro documentation.
 - [Atlantic Agentic Labs](https://docs.atlanticagenticlabs.com/mcp/public/) `https://ask.atlanticagenticlabs.com/mcp`
