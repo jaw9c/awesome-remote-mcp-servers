@@ -7,7 +7,8 @@
 
 A curated, opinionated list of high-quality **remote** Model Context Protocol (MCP) servers. This repository focuses on listing official and well-maintained MCP servers that can be accessed over the internet, helping developers discover reliable and production-ready services for their AI applications.
 
-## What is MCP?
+## What is MCP?| KinoClaw | Video & Media | `https://kinoclaw.com/mcp` | OAuth2.1 | [KinoClaw](https://kinoclaw.com) | [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=KinoClaw&connectorUrl=https%3A%2F%2Fkinoclaw.com%2Fmcp) |
+
 
 [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) is a protocol that enables AI models to interact with external tools and resources. Remote MCP servers allow clients to securely connect to these services over the internet.
 
