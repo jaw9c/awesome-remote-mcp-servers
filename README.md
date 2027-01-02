@@ -3410,6 +3410,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Destava](https://destava.com/mcp/docs) `https://destava.com/mcp`
   [![Destava job search MCP connector](https://glama.ai/mcp/connectors/com.destava/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.destava/jobs)
   🔓 - Search current job postings from companies' own career sites, check if one is still open, set up a daily search.
+- [HÜNT](https://huntshare.tech/agents) `https://api.huntshare.tech/mcp/oauth`
+  [![HÜNT MCP connector](https://glama.ai/mcp/connectors/tech.huntshare/hunt/badges/score.svg)](https://glama.ai/mcp/connectors/tech.huntshare/hunt)
+  🔐 - Find candidates across ~350 sources, score them against a job and check work history before the offer.
 - [Hyr](https://gethyr.app/pages/mcp) `https://mcp.gethyr.app/mcp`
   [![Hyr MCP connector](https://glama.ai/mcp/connectors/app.gethyr.mcp/hyr/badges/score.svg)](https://glama.ai/mcp/connectors/app.gethyr.mcp/hyr)
   🔐 - Search tech, product and design jobs in India and remote without an account; sign in to save and track them.
