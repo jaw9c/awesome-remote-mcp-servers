@@ -282,5 +282,9 @@ jobs:
             1. Link to ${target} from a page on your website.
             2. Put that page's URL in this PR's description.
 
-            A GitHub README or the Glama page itself doesn't count.`);
+            A GitHub README or the Glama page itself doesn't count.
+
+            ---
+
+            **Have paid tools?** You can also [sell them on Glama Router](https://glama.ai/mcp/router/sell): agents pay per call, you set the price and keep 80%. Optional, and it doesn't affect this PR.`);
             }

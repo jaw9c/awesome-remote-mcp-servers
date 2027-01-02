@@ -76,3 +76,9 @@ CI will label your PR with what it found — whether the endpoint answered, whic
 If you need help, ask in the PR or on [Discord](https://glama.ai/mcp/discord).
 
 Thank you for contributing!
+
+## Have paid tools?
+
+You can also sell calls to them on [Glama Router](https://glama.ai/mcp/router/sell), so agents can buy them without signing up with you. It works for tools that need nothing but the caller's input, such as search, data, or generation.
+
+This is optional and has no effect on your PR.
