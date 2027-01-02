@@ -4613,6 +4613,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Mureka MCP Server by useapi.net](https://useapi.net/docs/api-mureka-v1/mcp) `https://api.useapi.net/v1/mureka/mcp`
   [![Mureka MCP Server by useapi.net MCP connector](https://glama.ai/mcp/connectors/net.useapi/mureka/badges/score.svg)](https://glama.ai/mcp/connectors/net.useapi/mureka)
   🔐 - Mureka songs in your own voice, stems, sheet music and speech on your Mureka account. Not affiliated with Mureka.
+- [Noiz AI](https://developers.noiz.ai/guides/voice-mcp) `https://noiz.ai/v1/mcp`
+  [![Noiz AI MCP connector](https://glama.ai/mcp/connectors/io.github.NoizAI/noiz/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.NoizAI/noiz)
+  🔐 - Synthesize expressive speech with inline emotion tags, 3-second voice cloning, sound effects, and audio transcription.
 - [Phoenix Labs](https://phoenixlabs.space/developers) `https://api.phoenixlabs.space/mcp`
   [![Phoenix Labs MCP connector](https://glama.ai/mcp/connectors/io.github.thekillsquad007/phoenix-labs/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.thekillsquad007/phoenix-labs)
   🔐 - Restore old video and turn stills into clips with sound; you approve a spending limit, top-ups by card or USDC.
